@@ -613,3 +613,62 @@ p { margin: 0 0 14px; color: var(--dim); }
 .matrix td:first-child { color: #DCE2EA; width: 116px; }
 .matrix td:last-child a { white-space: nowrap; }
 .phone { aspect-ratio: 9 / 17.2; }
+
+/* ---------- hero art ---------- */
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  grid-template-areas: "copy art" "stats stats";
+  align-items: center;
+  gap: 40px 44px;
+}
+.hero-copy { grid-area: copy; }
+.hero-art { grid-area: art; position: relative; height: 470px; }
+.hero-art .art-phone {
+  position: absolute;
+  border-radius: 34px;
+  padding: 8px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, .2), rgba(255, 255, 255, .04));
+  box-shadow: 0 46px 90px -40px rgba(0, 0, 0, .95), inset 0 0 0 1px rgba(255, 255, 255, .16);
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero-art .art-phone::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 90% at 10% 0%, var(--hue-a), transparent 60%),
+    radial-gradient(120% 100% at 90% 100%, var(--hue-b), transparent 62%);
+}
+.hero-art .art-phone > .mock { position: absolute; inset: 8px; border-radius: 26px; overflow: hidden; background: var(--hue-bg); }
+.hero-art .art-phone .mock { padding: 14px 13px 16px; font-size: 10px; }
+.hero-art .art-phone .mock-num { font-size: 24px; }
+.hero-art .p1 { width: 218px; aspect-ratio: 9 / 17.4; left: 12px; top: 6px; transform: rotate(-7deg); z-index: 2; }
+.hero-art .p2 { width: 196px; aspect-ratio: 9 / 17.4; right: 6px; top: 58px; transform: rotate(6.5deg); z-index: 1; opacity: .96; }
+.hero-art .art-tag {
+  position: absolute;
+  font-size: 12px;
+  color: #DCE2EA;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  background: rgba(10, 12, 16, .82);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 30px -16px rgba(0, 0, 0, .9);
+}
+.hero-art .t1 { left: -6px; top: 372px; }
+.hero-art .t2 { right: 12px; top: 24px; }
+.hero-stats { grid-area: stats; margin-top: 8px; }
+
+@media (max-width: 1120px) {
+  .hero-grid { grid-template-columns: 1fr; grid-template-areas: "copy" "stats"; }
+  .hero-art { display: none; }
+}
+
+/* hero tuning */
+.hero-grid h1 { font-size: clamp(32px, 3.5vw, 50px); }
+.hero-grid .lead { margin-top: 18px; font-size: 16.5px; }
+.hero-art .t1 { left: -4px; top: 430px; }
+.hero-art .t2 { right: 4px; top: 12px; }
+.hero-art { height: 500px; }
