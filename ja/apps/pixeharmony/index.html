@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PixeHarmony · harmonyos-works</title>
-<meta name="description" content="PixeHarmony：Photoshop 5.0流のワークスペースを持つHarmonyOS画像エディタ。38ツール、147ダイアログ、82フィルタ、Uint8Arrayのピクセルエンジン。">
+<meta name="description" content="PixeHarmony：Photoshop 5.0流のワークスペースを持つ画像エディタ。38ツール、147ダイアログ、82フィルタ、3ペインと10枚の起動画面。">
 <link rel="canonical" href="https://harmonyos-works.github.io/ja/apps/pixeharmony/">
 <link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/pixeharmony/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/pixeharmony/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/pixeharmony/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/pixeharmony/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="harmonyos-works">
 <meta property="og:title" content="PixeHarmony · harmonyos-works">
-<meta property="og:description" content="PixeHarmony：Photoshop 5.0流のワークスペースを持つHarmonyOS画像エディタ。38ツール、147ダイアログ、82フィルタ、Uint8Arrayのピクセルエンジン。">
+<meta property="og:description" content="PixeHarmony：Photoshop 5.0流のワークスペースを持つ画像エディタ。38ツール、147ダイアログ、82フィルタ、3ペインと10枚の起動画面。">
 <meta property="og:url" content="https://harmonyos-works.github.io/ja/apps/pixeharmony/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
@@ -20,9 +20,10 @@
 <meta name="theme-color" content="#07080A">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PixeHarmony", "alternativeName": "PixeHarmony", "applicationCategory": "創作", "operatingSystem": "HarmonyOS", "description": "合成もフィルタもプレーンなUint8Arrayの上で動くネイティブのピクセルエンジン。広い画面は3ペイン、狭い画面はタッチ優先の配置です。", "url": "https://harmonyos-works.github.io/ja/apps/pixeharmony/", "inLanguage": "ja", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PixeHarmony", "alternativeName": "PixeHarmony", "applicationCategory": "創作", "description": "広い画面では3ペイン、狭い画面ではタッチ優先の配置。レイヤー、選択範囲、合成モード、フィルタ、AIアシスタント、そして10枚の起動画面。", "url": "https://harmonyos-works.github.io/ja/apps/pixeharmony/", "inLanguage": "ja", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
 </head>
-<body>
+<body data-app="pro">
+<div class="progress" aria-hidden="true"></div>
 <div class="aurora"></div>
 <div class="grain"></div>
 <header class="topbar">
@@ -34,9 +35,9 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>HarmonyOS ネイティブアプリ</span></a>
-    <nav class="nav" data-nav><a href="/ja/">ホーム</a><a href="/ja/apps//">作品一覧</a><a href="/ja/about//">このサイト</a><a href="/ja/privacy//">プライバシー</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
-    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="言語"><a href="/apps/pixeharmony/" lang="en" hreflang="en">EN</a><a href="/zh/apps/pixeharmony/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/pixeharmony/" lang="ja" hreflang="ja" aria-current="true">日本語</a></div><button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu>
+</svg><b>harmonyos-works</b><span>ひとつのスタジオ · 8つの作品</span></a>
+    <nav class="nav" data-nav><a href="/ja/">ホーム</a><a href="/ja/apps/">作品一覧</a><a href="/ja/about/">このサイト</a><a href="/ja/privacy/">プライバシー</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="言語"><a href="/apps/pixeharmony/" data-lang="en" lang="en" hreflang="en">EN</a><a href="/zh/apps/pixeharmony/" data-lang="zh" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/pixeharmony/" data-lang="ja" lang="ja" hreflang="ja" aria-current="true">日本語</a></div><button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
     </button></div>
   </div>
@@ -46,10 +47,10 @@
 <section class="detail-hero">
   <div class="wrap">
     <div class="detail-top"><a href="/ja/">ホーム</a><span class="sep">/</span><a href="/ja/apps/">作品一覧</a><span class="sep">/</span><span>PixeHarmony</span></div>
-    <div class="detail-title"><h1>PixeHarmony</h1><span class="latin">ピクセルエディタ</span></div>
-    <p class="lead detail-lead">合成もフィルタもプレーンなUint8Arrayの上で動くネイティブのピクセルエンジン。広い画面は3ペイン、狭い画面はタッチ優先の配置です。</p>
-    <div class="showcase wide" style="--hue-a:rgba(61,126,255,.34);--hue-b:rgba(120,132,160,.26);--hue-soft:rgba(61,126,255,.14)">
-  <div class="showcase-wide" style="--hue-bg:#08090B">
+    <div class="detail-title"><h1>PixeHarmony</h1><span class="latin">画像編集 · 38のツール</span></div>
+    <p class="lead detail-lead">広い画面では3ペイン、狭い画面ではタッチ優先の配置。レイヤー、選択範囲、合成モード、フィルタ、AIアシスタント、そして10枚の起動画面。</p>
+    <div class="showcase wide" style="--hue-a:#3D7EFF;--hue-b:#0B2A6B;--hue-bg:#080B12;--hue-soft:rgba(61,126,255,.26)">
+  <div class="showcase-wide" style="--hue-bg:#080B12">
 <div class="mock" style="padding:0;gap:0">
   <div style="display:flex;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04)">
     <span style="background:linear-gradient(160deg,#4A85FF,#2F6EF0);border-radius:5px;padding:2px 6px;font-size:9px;font-weight:700">PIXE</span>
@@ -78,7 +79,7 @@
 </div></div>
   <div class="showcase-caption"><div><b>38</b><span>ツール</span></div><div><b>147</b><span>ダイアログ</span></div><div><b>82</b><span>フィルタ</span></div></div>
 </div>
-    <div class="meta-table"><div><dt>パッケージ</dt><dd>com.yugakhan.pixeharmony</dd></div><div><dt>SDK / 形態</dt><dd>HarmonyOS 5.0.0 (API 12) · phone / tablet / 2in1</dd></div><div><dt>ツールボックス</dt><dd>38ツール。長押しで同じ組の隠れたツールが出ます</dd></div><div><dt>フィルタと調整</dt><dd>82のフィルタ名すべてがFilterEngineへ。19の合成モード</dd></div><div><dt>テスト</dt><dd>ロジックのアサーション300件＋ヘッドレスUIケース406件＋監査30件</dd></div><div><dt>権限</dt><dd>INTERNETのみ。しかもAIアシスタントを設定した後だけ通信します</dd></div></div>
+    <div class="world-note"><span class="world-label">それだけの世界</span><p>ほぼ黒の上のエレクトリックブルー。直角、等幅のラベル、背景に静かに沈むチェッカー。道具としての規律がそのまま画面になっています。</p></div>
   </div>
 </section>
 
@@ -86,26 +87,24 @@
   <div class="wrap prose-grid">
     <div class="prose">
       <h2>できること</h2>
-      <p>Photoshop 5.0 のワークスペースをHarmonyOSへ。38のツール、147のダイアログ、82のフィルタ。</p>
-      <ul class="feature-list"><li><b>ピクセルエンジン</b>ビットマップ、合成、ブレンド、Lanczosリサンプリング、82のフィルタをすべてプレーンなUint8Arrayで実装し、決定的にテストできます。</li><li><b>ワークスペース</b>広い画面はPS5流の3ペイン（メニュー／オプション／ツールボックス／キャンバス／パレット／ステータスバー）。狭い画面は360vpでも使えるタッチ優先の配置に切り替えます。</li><li><b>レイヤーと選択範囲</b>レイヤーグループ、マスク、クリッピングパス、10種のレイヤースタイル。矩形、なげなわ、多角形なげなわ、マジックワンドと4つの合成モード。</li><li><b>手が覚えている操作</b>スペース＋ドラッグでパン、[ ] でブラシ径、Xで前景と背景を交換、Tabで全パネルを畳んで元通りに戻す、Altクリックでスポイト。</li><li><b>AIアシスタント</b>自分のendpointとkeyを持ち込めます。20のホワイトリストツールと3つの関門：読み取り専用、確認が必要、ターンごとの予算。</li><li><b>起動画面</b>12点のデザインから1枚をランダムに。2.6秒、またはタップでエディタへ入ります。</li></ul>
-      <h2 style="margin-top:44px">作りと取捨選択</h2>
-      <h3>移行の参照物</h3><p>SwiftUI＋PixeCoreの実装を参照し、ファイルごとに対照して移しました。表のSwiftファイルはすべて、対応するArkTSの実体を指せます。</p><h3>不具合をゲートに書く</h3><p>実画像を読み、実ディスクに書き、実際に触る。これで初回保存の失敗、長いファイル名で絵文字が切れる問題、テクスチャ系フィルタが実写真で白紙になる問題、読み取り専用モードが確認操作で迂回される問題を捕まえました。</p><h3>正直な限界</h3><p>CMYKとLabはモードフラグと近似変換で、完全なICCエンジンではありません。印刷は印刷用PNGの書き出しに変更しました。サードパーティアプリからシステムの印刷を直接呼べないためです。</p>
-      <h2 style="margin-top:44px">権限とデータ</h2>
+      <p>Photoshop 5.0 のワークスペースを一から組み直す。38のツール、147のダイアログ、82のフィルタ。</p>
+      <ul class="feature-list"><li><b>ピクセルエンジン</b>ビットマップ編集、合成、ブレンド、リサンプリング、82のフィルタが同じ決定的なエンジンを通ります。同じ入力なら同じ結果です。</li><li><b>ワークスペース</b>広い画面はPS5流の3ペイン（メニュー／オプション／ツールボックス／キャンバス／パレット／ステータスバー）。狭い画面は360vpでも使えるタッチ優先の配置に切り替えます。</li><li><b>レイヤーと選択範囲</b>レイヤーグループ、マスク、クリッピングパス、10種のレイヤースタイル。矩形、なげなわ、多角形なげなわ、マジックワンドと4つの合成モード。</li><li><b>手が覚えている操作</b>スペース＋ドラッグでパン、[ ] でブラシ径、Xで前景と背景を交換、Tabで全パネルを畳んで元通りに戻す、Altクリックでスポイト。</li><li><b>AIアシスタント</b>自分のendpointとkeyを持ち込めます。20のホワイトリストツールと3つの関門：読み取り専用、確認が必要、ターンごとの予算。</li><li><b>起動画面</b>12点のデザインから1枚をランダムに。2.6秒、またはタップでエディタへ入ります。</li></ul>
+      <h2 style="margin-top:44px">触れるもの</h2>
       <table class="matrix">
         <tbody><tr><td>2. 集める情報・集めない情報</td><td>個人情報は収集せず、画像もアップロードしません。ドキュメント、最近使ったファイル、設定は端末内に残ります。</td></tr><tr><td>3. 権限</td><td>宣言する権限はINTERNETのみ。「AIアシスタント」に自分のサービスアドレスとKeyを入力し、自分でリクエストを送ったときだけ通信します。</td></tr><tr><td>4. 通信とデータ送信</td><td>AIのリクエストは入力したendpointにだけ送られます。Keyは端末の設定にのみ存在し、ドキュメントにも最近使ったファイルにもログにも入りません。画面には伏せた形だけを表示します。</td></tr><tr><td>5. サードパーティサービス</td><td>サードパーティの解析も広告もありません。画像の読み書きはすべてシステムのファイルピッカー経由で、アプリがフォトライブラリを直接触ることはありません。</td></tr><tr><td>7. あなたの権利と削除方法</td><td>Help ▸ Privacy Settings でいつでも同意を撤回して終了できます。アンインストールで端末内の設定と最近使ったファイルの記録は消えますが、システムに保存した画像は影響を受けません。</td></tr></tbody>
       </table>
-      <p class="note">正式な条項はPixeHarmonyプライバシーポリシーにあります。 <a class="inline-link" href="/ja/privacy/pixeharmony/">→</a></p>
+      <p class="note">PixeHarmony の詳しい説明は専用ページにあります。 <a class="inline-link" href="/ja/privacy/pixeharmony/">→</a></p>
     </div>
     <aside>
       <div class="principle" style="padding:22px 20px">
-        <h3 style="font-size:15px">リポジトリ</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">ソースは組織のリポジトリで管理しています。当サイトはインストーラを配布しません。</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/PixeHarmony" target="_blank" rel="noopener">PixeHarmony を見る ↗</a>
+        <h3 style="font-size:15px">同じ合集のなかで</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">ThemePack · Music Ball</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/ja/apps/">すべての作品へ</a>
       </div>
       <div class="principle" style="padding:22px 20px;margin-top:14px">
-        <h3 style="font-size:15px">ほかの作品</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">ThemePack · Music Ball</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/ja/apps/">作品一覧へ戻る</a>
+        <h3 style="font-size:15px">触れるもの</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">宣言する権限はINTERNETのみ。「AIアシスタント」に自分のサービスアドレスとKeyを入力し、自分でリクエストを送ったときだけ通信します。</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/ja/privacy/pixeharmony/">プライバシーとデータ →</a>
       </div>
     </aside>
   </div>
@@ -132,8 +131,8 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>HarmonyOS ネイティブアプリ</span></a>
-        <p style="max-width:26em;font-size:13.5px">HarmonyOSネイティブアプリの作品集：家計簿、睡眠、光で育つ植物、手描きの日記、テーマ、画像エディタ、リズムゲーム。すべてオフライン優先で、データは端末の中に残ります。</p>
+</svg><b>harmonyos-works</b><span>ひとつのスタジオ · 8つの作品</span></a>
+        <p style="max-width:26em;font-size:13.5px">ひとつのスタジオの作品集：家計簿、睡眠、光で育つ植物、手描きの日記、テーマ、画像エディタ、リズムゲーム。すべてオフライン優先で、データは端末に残ります。</p>
       </div>
       <div><h4>作品</h4><a href="/ja/apps/bearledger/">BearLedger</a><a href="/ja/apps/lightsleep/">LightSleep</a><a href="/ja/apps/sunpick/">SunPick</a><a href="/ja/apps/sunlight/">Sunlight</a><a href="/ja/apps/gardennotes/">Garden Notes</a><a href="/ja/apps/themepack/">ThemePack</a><a href="/ja/apps/pixeharmony/">PixeHarmony</a><a href="/ja/apps/musicball/">Music Ball</a></div>
       <div><h4>サイト</h4>

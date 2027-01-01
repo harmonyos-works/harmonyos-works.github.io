@@ -21,8 +21,20 @@
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 
+<script>(function(){try{
+  var want = localStorage.getItem('hw.lang');
+  if(!want){
+    var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+    var m = String(n).toLowerCase().slice(0,2);
+    want = (m === 'zh' || m === 'ja') ? m : 'en';
+  }
+  if(want !== 'en' && location.pathname.indexOf('/' + want + '/') !== 0){
+    location.replace('/' + want + location.pathname + location.search + location.hash);
+  }
+}catch(e){}})();</script>
 </head>
-<body>
+<body data-app="">
+<div class="progress" aria-hidden="true"></div>
 <div class="aurora"></div>
 <div class="grain"></div>
 <header class="topbar">
@@ -34,9 +46,9 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
-    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
-    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/privacy/lightsleep/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/privacy/lightsleep/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/privacy/lightsleep/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
+</svg><b>harmonyos-works</b><span>an app studio · eight works</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps/">Works</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/privacy/lightsleep/" data-lang="en" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/privacy/lightsleep/" data-lang="zh" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/privacy/lightsleep/" data-lang="ja" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
     </button></div>
   </div>
@@ -53,7 +65,7 @@
 <section class="section" style="padding-top:26px">
   <div class="wrap doc">
     <div class="callout"><p><strong>Summary：</strong>No personal information is collected. Playback history, mix presets, calm streaks and sleep logs stay on this device.</p></div>
-    <h2>Scope</h2><p>This policy covers LightSleep (LightSleep) on every supported form factor, including the current version described here. Where the in-app text differs from this page, the full text shipped with the app governs.</p><h2>What we collect, and what we do not</h2><p>No personal information is collected. Playback history, mix presets, calm streaks and sleep logs stay on this device.</p><p>We never collect contacts, messages, call logs, precise location, device identifiers (IMEI / OAID / IDFA) or clipboard contents, and we build no advertising profiles.</p><h2>Permissions</h2><p>Only the audio playback capability, used to play the bundled sounds. No microphone, location or contacts.</p><p>A permission is only triggered when the matching feature is actually used. Decline it and the rest of the app keeps working.</p><h2>Network and uploads</h2><p>Playback and statistics are entirely offline; nothing about what you listen to or how you sleep is uploaded.</p><h2>Third-party services</h2><p>No third-party analytics, advertising or push SDK.</p><h2>Storage and retention</h2><p>Data lives inside the app sandbox — system Preferences or app-private files. There is no server copy, so there is nothing to outlive a retention period on a backend. How long it is kept depends on when you delete it.</p><h2>Your rights and deletion</h2><p>Uninstall the app or clear its data in system settings to remove every local record.</p><p>Because no personally identifying information is collected, there is no account data on our side to export or correct. The data stays in your hands.</p><h2>Children</h2><p>The app is not designed for children specifically and collects no age information. If a minor uses it under a guardian&#x27;s guidance, the data still stays on the device.</p><h2>Changes to this policy</h2><p>If a later version adds a capability that processes personal data (an optional cloud sync, for example), it will be announced in the release notes and in-app, and will only be enabled after you explicitly agree.</p><h2>Contact</h2><p>Questions about this policy can go to the organisation&#x27;s issue tracker: <a class="inline-link" href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">https://github.com/harmonyos-works/issues</a>.</p>
+    <h2>Scope</h2><p>This policy covers LightSleep (LightSleep) on every supported form factor, including the current version described here. Where the in-app text differs from this page, the full text shipped with the app governs.</p><h2>What we collect, and what we do not</h2><p>No personal information is collected. Playback history, mix presets, calm streaks and sleep logs stay on this device.</p><p>We never collect contacts, messages, call logs, precise location, device identifiers (IMEI / OAID / IDFA) or clipboard contents, and we build no advertising profiles.</p><h2>Permissions</h2><p>Only the audio playback capability, used to play the bundled sounds. No microphone, location or contacts.</p><p>A permission is only triggered when the matching feature is actually used. Decline it and the rest of the app keeps working.</p><h2>Network and uploads</h2><p>Playback and statistics are entirely offline; nothing about what you listen to or how you sleep is uploaded.</p><h2>Third-party services</h2><p>No third-party analytics, advertising or push services.</p><h2>Storage and retention</h2><p>Data lives inside the app sandbox — system Preferences or app-private files. There is no server copy, so there is nothing to outlive a retention period on a backend. How long it is kept depends on when you delete it.</p><h2>Your rights and deletion</h2><p>Uninstall the app or clear its data in system settings to remove every local record.</p><p>Because no personally identifying information is collected, there is no account data on our side to export or correct. The data stays in your hands.</p><h2>Children</h2><p>The app is not designed for children specifically and collects no age information. If a minor uses it under a guardian&#x27;s guidance, the data still stays on the device.</p><h2>Changes to this policy</h2><p>If a later version adds a capability that processes personal data (an optional cloud sync, for example), it will be announced in the release notes and in-app, and will only be enabled after you explicitly agree.</p><h2>Contact</h2><p>Questions about this policy can go to the organisation&#x27;s issue tracker: <a class="inline-link" href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">https://github.com/harmonyos-works/issues</a>.</p>
     <p class="note">App details · <a class="inline-link" href="/apps/lightsleep/">LightSleep</a> · <a class="inline-link" href="/privacy/">All privacy notes</a></p>
   </div>
 </section>
@@ -70,8 +82,8 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
-        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
+</svg><b>harmonyos-works</b><span>an app studio · eight works</span></a>
+        <p style="max-width:26em;font-size:13.5px">A studio collection: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, data stays on your device.</p>
       </div>
       <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
       <div><h4>Site</h4>

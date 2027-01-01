@@ -1,6 +1,16 @@
 (function () {
   document.documentElement.classList.add('anim');
 
+  // 语言：记住显式选择，避免下次被系统语言再次改写
+  try {
+    document.querySelectorAll('.lang-switch a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var code = a.getAttribute('data-lang');
+        if (code) localStorage.setItem('hw.lang', code);
+      });
+    });
+  } catch (e) {}
+
   // mobile nav
   var btn = document.querySelector("[data-menu]");
   var nav = document.querySelector("[data-nav]");
@@ -33,6 +43,29 @@
     } else {
       items.forEach(function (el) { el.classList.add("in"); });
     }
+  }
+
+  // 卡片鼠标跟随光
+  document.querySelectorAll(".card").forEach(function (card) {
+    card.addEventListener("pointermove", function (e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", ((e.clientX - r.left) / r.width) * 100 + "%");
+      card.style.setProperty("--my", ((e.clientY - r.top) / r.height) * 100 + "%");
+    });
+  });
+
+
+  // 顶部阅读进度
+  var bar = document.querySelector('.progress');
+  if (bar) {
+    var tick = function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var p = h > 0 ? window.scrollY / h : 0;
+      bar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, p)) + ')';
+    };
+    window.addEventListener('scroll', tick, { passive: true });
+    window.addEventListener('resize', tick);
+    tick();
   }
 
   // category filter on /apps/

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The collection · harmonyos-works</title>
-<meta name="description" content="All native HarmonyOS works from harmonyos-works: bookkeeping, sleep, light-grown plants, a drawn diary, a skeuomorphic theme, an image editor and a rhythm game, with capabilities and privacy terms for each.">
+<meta name="description" content="All eight works: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game, each with what it does and what it touches.">
 <link rel="canonical" href="https://harmonyos-works.github.io/apps/">
 <link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="harmonyos-works">
 <meta property="og:title" content="The collection · harmonyos-works">
-<meta property="og:description" content="All native HarmonyOS works from harmonyos-works: bookkeeping, sleep, light-grown plants, a drawn diary, a skeuomorphic theme, an image editor and a rhythm game, with capabilities and privacy terms for each.">
+<meta property="og:description" content="All eight works: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game, each with what it does and what it touches.">
 <meta property="og:url" content="https://harmonyos-works.github.io/apps/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
@@ -20,9 +20,21 @@
 <meta name="theme-color" content="#07080A">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The collection", "url": "https://harmonyos-works.github.io/apps/", "hasPart": [{"@type": "SoftwareApplication", "name": "BearLedger", "applicationCategory": "Life", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/bearledger/"}, {"@type": "SoftwareApplication", "name": "LightSleep", "applicationCategory": "Life", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/lightsleep/"}, {"@type": "SoftwareApplication", "name": "SunPick", "applicationCategory": "Life", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/sunpick/"}, {"@type": "SoftwareApplication", "name": "Sunlight", "applicationCategory": "Life", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/sunlight/"}, {"@type": "SoftwareApplication", "name": "Garden Notes", "applicationCategory": "Creation", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/gardennotes/"}, {"@type": "SoftwareApplication", "name": "ThemePack", "applicationCategory": "Themes", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/themepack/"}, {"@type": "SoftwareApplication", "name": "PixeHarmony", "applicationCategory": "Creation", "operatingSystem": "HarmonyOS", "url": "https://harmonyos-works.github.io/apps/pixeharmony/"}, {"@type": "SoftwareApplication", "name": "Music Ball", "applicationCategory": "Games", "operatingSystem": "Mini program / H5", "url": "https://harmonyos-works.github.io/apps/musicball/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The collection", "url": "https://harmonyos-works.github.io/apps/", "hasPart": [{"@type": "SoftwareApplication", "name": "BearLedger", "applicationCategory": "Life", "url": "https://harmonyos-works.github.io/apps/bearledger/"}, {"@type": "SoftwareApplication", "name": "LightSleep", "applicationCategory": "Life", "url": "https://harmonyos-works.github.io/apps/lightsleep/"}, {"@type": "SoftwareApplication", "name": "SunPick", "applicationCategory": "Life", "url": "https://harmonyos-works.github.io/apps/sunpick/"}, {"@type": "SoftwareApplication", "name": "Sunlight", "applicationCategory": "Life", "url": "https://harmonyos-works.github.io/apps/sunlight/"}, {"@type": "SoftwareApplication", "name": "Garden Notes", "applicationCategory": "Creation", "url": "https://harmonyos-works.github.io/apps/gardennotes/"}, {"@type": "SoftwareApplication", "name": "ThemePack", "applicationCategory": "Themes", "url": "https://harmonyos-works.github.io/apps/themepack/"}, {"@type": "SoftwareApplication", "name": "PixeHarmony", "applicationCategory": "Creation", "url": "https://harmonyos-works.github.io/apps/pixeharmony/"}, {"@type": "SoftwareApplication", "name": "Music Ball", "applicationCategory": "Games", "url": "https://harmonyos-works.github.io/apps/musicball/"}]}</script>
+<script>(function(){try{
+  var want = localStorage.getItem('hw.lang');
+  if(!want){
+    var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+    var m = String(n).toLowerCase().slice(0,2);
+    want = (m === 'zh' || m === 'ja') ? m : 'en';
+  }
+  if(want !== 'en' && location.pathname.indexOf('/' + want + '/') !== 0){
+    location.replace('/' + want + location.pathname + location.search + location.hash);
+  }
+}catch(e){}})();</script>
 </head>
-<body>
+<body data-app="">
+<div class="progress" aria-hidden="true"></div>
 <div class="aurora"></div>
 <div class="grain"></div>
 <header class="topbar">
@@ -34,9 +46,9 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
-    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
-    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
+</svg><b>harmonyos-works</b><span>an app studio · eight works</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps/">Works</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/" data-lang="en" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/" data-lang="zh" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/" data-lang="ja" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
     </button></div>
   </div>
@@ -45,16 +57,16 @@
 
 <section class="hero" style="padding-bottom:10px">
   <div class="wrap">
-    <span class="eyebrow">All works</span>
+    <span class="eyebrow">all works</span>
     <h1 class="h1-sub">The collection</h1>
-    <p class="lead" style="max-width:44em">8 repositories, 8 apps. Grouped by use — life, creation, themes, games — and every card opens a full write-up.</p>
+    <p class="lead" style="max-width:44em">Eight works, four moods. Start from any card — each opens into its own world, with what it does, how it feels and what it touches.</p>
   </div>
 </section>
 <section class="section" style="padding-top:34px">
   <div class="wrap">
     <div class="toolbar" role="group" aria-label="Filter by category"><button class="filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" type="button" data-filter="life" aria-pressed="false">Life</button><button class="filter" type="button" data-filter="create" aria-pressed="false">Creation</button><button class="filter" type="button" data-filter="theme" aria-pressed="false">Themes</button><button class="filter" type="button" data-filter="game" aria-pressed="false">Games</button></div>
-    <div class="grid" data-grid><a class="card reveal" href="/apps/bearledger/" style="--hue-a:rgba(255,176,74,.42);--hue-b:rgba(226,92,92,.28);--hue-bg:#0D0B09;--hue-soft:rgba(255,176,74,.14)" data-cat="life">
-  <div class="cover" style="--hue-a:rgba(255,176,74,.42);--hue-b:rgba(226,92,92,.28);--hue-bg:#0D0B09;--hue-soft:rgba(255,176,74,.14)">
+    <div class="grid" data-grid><a class="card reveal" href="/apps/bearledger/" style="--hue-a:#F0A43C;--hue-b:#8A5A2B;--hue-bg:#1A1209;--hue-soft:rgba(240,164,60,.24)" data-cat="life" data-theme="ledger">
+  <div class="cover" style="--hue-a:#F0A43C;--hue-b:#8A5A2B;--hue-bg:#1A1209;--hue-soft:rgba(240,164,60,.24)">
 <div class="mock">
   <div class="mock-row"><span class="mock-title">BearLedger</span><span class="mock-spacer"></span><span class="mock-pill">November</span></div>
   <div class="mock-glass" style="color:#FFB84D">
@@ -75,11 +87,11 @@
 </div></div>
   <div class="card-body">
     <div class="card-title"><h3>BearLedger</h3><span class="chip">Life</span></div>
-    <p>A bear that changes outfits keeps your books — expenses, to-dos and collectible cards in one offline app.</p>
-    <div class="chips"><span class="chip">ArkTS native</span><span class="chip">35 screens</span><span class="chip">No network permission</span></div>
+    <p>A bear that changes outfits keeps your books — expenses, to-dos, habits and collectible cards in one app.</p>
+    <div class="chips"><span class="chip">35 screens</span><span class="chip">24 bear motions</span><span class="chip">no permissions</span></div>
   </div>
-</a><a class="card reveal" href="/apps/lightsleep/" style="--hue-a:rgba(96,124,255,.40);--hue-b:rgba(70,58,168,.34);--hue-bg:#090A14;--hue-soft:rgba(96,124,255,.14)" data-cat="life">
-  <div class="cover" style="--hue-a:rgba(96,124,255,.40);--hue-b:rgba(70,58,168,.34);--hue-bg:#090A14;--hue-soft:rgba(96,124,255,.14)">
+</a><a class="card reveal" href="/apps/lightsleep/" style="--hue-a:#6E7BFF;--hue-b:#3B2A82;--hue-bg:#0A0B1C;--hue-soft:rgba(110,123,255,.24)" data-cat="life" data-theme="night">
+  <div class="cover" style="--hue-a:#6E7BFF;--hue-b:#3B2A82;--hue-bg:#0A0B1C;--hue-soft:rgba(110,123,255,.24)">
 <div class="mock">
   <div class="mock-row"><span class="mock-title">LightSleep</span><span class="mock-spacer"></span><span class="mock-sub">23:41</span></div>
   <div class="mock-glass" style="color:#8FA6FF">
@@ -99,10 +111,10 @@
   <div class="card-body">
     <div class="card-title"><h3>LightSleep</h3><span class="chip">Life</span></div>
     <p>87 white-noise tracks, six-channel mixing and sixteen unwinding mini-games — sleep turned into a ritual.</p>
-    <div class="chips"><span class="chip">ArkTS native</span><span class="chip">87 noise tracks</span><span class="chip">Plays locally</span></div>
+    <div class="chips"><span class="chip">87 noise tracks</span><span class="chip">6-channel mix</span><span class="chip">sleep log</span></div>
   </div>
-</a><a class="card reveal" href="/apps/sunpick/" style="--hue-a:rgba(246,181,0,.34);--hue-b:rgba(63,174,47,.30);--hue-bg:#E9E7DE;--hue-soft:rgba(246,181,0,.10)" data-cat="life">
-  <div class="cover" style="--hue-a:rgba(246,181,0,.34);--hue-b:rgba(63,174,47,.30);--hue-bg:#E9E7DE;--hue-soft:rgba(246,181,0,.10)">
+</a><a class="card reveal" href="/apps/sunpick/" style="--hue-a:#2B3ED0;--hue-b:#0E1436;--hue-bg:#F3EFE2;--hue-soft:rgba(43,62,208,.18)" data-cat="life" data-theme="paper">
+  <div class="cover" style="--hue-a:#2B3ED0;--hue-b:#0E1436;--hue-bg:#F3EFE2;--hue-soft:rgba(43,62,208,.18)">
 <div class="mock mock-light" style="color:#1C00CA">
   <div class="mock-row"><span class="mock-title">SunPick</span><span class="mock-spacer"></span><span class="mock-sub">12,480 lx</span></div>
   <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
@@ -128,10 +140,10 @@
   <div class="card-body">
     <div class="card-title"><h3>SunPick</h3><span class="chip">Life</span></div>
     <p>Bottle real window light, and grow a flower that is always one step short of full bloom.</p>
-    <div class="chips"><span class="chip">ArkTS native</span><span class="chip">Canvas 2D line art</span><span class="chip">Sensor-driven</span></div>
+    <div class="chips"><span class="chip">8 bloom stages</span><span class="chip">3,800 species</span><span class="chip">fed by daylight</span></div>
   </div>
-</a><a class="card reveal" href="/apps/sunlight/" style="--hue-a:rgba(24,200,170,.36);--hue-b:rgba(61,126,255,.30);--hue-bg:#07110F;--hue-soft:rgba(24,200,170,.13)" data-cat="life">
-  <div class="cover" style="--hue-a:rgba(24,200,170,.36);--hue-b:rgba(61,126,255,.30);--hue-bg:#07110F;--hue-soft:rgba(24,200,170,.13)">
+</a><a class="card reveal" href="/apps/sunlight/" style="--hue-a:#3FD3A8;--hue-b:#0E7C6B;--hue-bg:#06110F;--hue-soft:rgba(63,211,168,.24)" data-cat="life" data-theme="glass">
+  <div class="cover" style="--hue-a:#3FD3A8;--hue-b:#0E7C6B;--hue-bg:#06110F;--hue-soft:rgba(63,211,168,.24)">
 <div class="mock">
   <div class="mock-row"><span class="mock-title">Sunlight</span><span class="mock-spacer"></span><span class="mock-pill">AR</span></div>
   <div style="flex:1;min-height:0;position:relative;display:grid;place-items:center">
@@ -160,11 +172,11 @@
 </div></div>
   <div class="card-body">
     <div class="card-title"><h3>Sunlight</h3><span class="chip">Life</span></div>
-    <p>A glass jar rendered by native GLES3 — and in AR you can plant the flower on a laptop&#x27;s logo.</p>
-    <div class="chips"><span class="chip">ArkTS + C++</span><span class="chip">GLES 3.0</span><span class="chip">AR anchoring</span></div>
+    <p>A glass jar of living light — and in AR you can plant the flower on a laptop&#x27;s logo.</p>
+    <div class="chips"><span class="chip">3D glass jar</span><span class="chip">AR planting</span><span class="chip">instrument gauges</span></div>
   </div>
-</a><a class="card reveal" href="/apps/gardennotes/" style="--hue-a:rgba(236,222,196,.34);--hue-b:rgba(120,150,210,.28);--hue-bg:#EBE7DD;--hue-soft:rgba(236,222,196,.10)" data-cat="create">
-  <div class="cover" style="--hue-a:rgba(236,222,196,.34);--hue-b:rgba(120,150,210,.28);--hue-bg:#EBE7DD;--hue-soft:rgba(236,222,196,.10)">
+</a><a class="card reveal" href="/apps/gardennotes/" style="--hue-a:#7B4BE8;--hue-b:#2A1E52;--hue-bg:#0E0B18;--hue-soft:rgba(123,75,232,.22)" data-cat="create" data-theme="grid">
+  <div class="cover" style="--hue-a:#7B4BE8;--hue-b:#2A1E52;--hue-bg:#0E0B18;--hue-soft:rgba(123,75,232,.22)">
 <div class="mock mock-light" style="color:#1C00CA">
   <div class="mock-row"><span class="mock-title" style="font-family:var(--font)">Garden Notes</span><span class="mock-spacer"></span><span class="mock-sub" style="color:rgba(28,0,202,.55)">2026</span></div>
   <div style="flex:1;display:flex;flex-wrap:wrap;gap:4px;align-content:flex-start;padding-top:4px"><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span></div>
@@ -177,22 +189,22 @@
   <div class="card-body">
     <div class="card-title"><h3>Garden Notes</h3><span class="chip">Creation</span></div>
     <p>Draw a living thing, then write down how the day felt — the day grows in your garden.</p>
-    <div class="chips"><span class="chip">ArkTS native</span><span class="chip">Matching mini program</span><span class="chip">Stored locally</span></div>
+    <div class="chips"><span class="chip">draw then write</span><span class="chip">365 days</span><span class="chip">app + mini program</span></div>
   </div>
-</a><a class="card reveal" href="/apps/themepack/" style="--hue-a:rgba(198,142,74,.42);--hue-b:rgba(120,74,38,.36);--hue-bg:#120D08;--hue-soft:rgba(198,142,74,.14)" data-cat="theme">
-  <div class="cover" style="--hue-a:rgba(198,142,74,.42);--hue-b:rgba(120,74,38,.36);--hue-bg:#120D08;--hue-soft:rgba(198,142,74,.14)">
+</a><a class="card reveal" href="/apps/themepack/" style="--hue-a:#D9A45A;--hue-b:#7A4C1E;--hue-bg:#150F07;--hue-soft:rgba(217,164,90,.24)" data-cat="theme" data-theme="brass">
+  <div class="cover" style="--hue-a:#D9A45A;--hue-b:#7A4C1E;--hue-bg:#150F07;--hue-soft:rgba(217,164,90,.24)">
 <div class="mock">
-  <div class="mock-row"><span class="mock-title">ThemePack</span><span class="mock-spacer"></span><span class="mock-sub">HarmonyOS 6</span></div>
+  <div class="mock-row"><span class="mock-title">ThemePack</span><span class="mock-spacer"></span><span class="mock-sub">24 plates</span></div>
   <div style="flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(0,1fr);gap:6px"><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span><span style="aspect-ratio:1;border-radius:10px;background:linear-gradient(150deg,rgba(232,196,140,.9),rgba(140,96,48,.9));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.45)"></span></div>
   <div class="mock-row" style="gap:5px"><span class="mock-pill">Lock</span><span class="mock-pill">Home</span><span class="mock-pill">Icons</span><span class="mock-spacer"></span><span class="mock-sub">24 plates</span></div>
 </div></div>
   <div class="card-body">
     <div class="card-title"><h3>ThemePack</h3><span class="chip">Themes</span></div>
-    <p>A skeuomorphic theme for HarmonyOS 6: lock screen, home screen, icons and a preview video in one set.</p>
-    <div class="chips"><span class="chip">HarmonyOS 6</span><span class="chip">Skeuomorphic</span><span class="chip">Gallery preview</span></div>
+    <p>A skeuomorphic theme in brass, leather and smoked glass: lock screen, home screen, icons and a preview in one set.</p>
+    <div class="chips"><span class="chip">24 icon plates</span><span class="chip">lock + home</span><span class="chip">gallery preview</span></div>
   </div>
-</a><a class="card reveal" href="/apps/pixeharmony/" style="--hue-a:rgba(61,126,255,.34);--hue-b:rgba(120,132,160,.26);--hue-bg:#08090B;--hue-soft:rgba(61,126,255,.14)" data-cat="create">
-  <div class="cover" style="--hue-a:rgba(61,126,255,.34);--hue-b:rgba(120,132,160,.26);--hue-bg:#08090B;--hue-soft:rgba(61,126,255,.14)">
+</a><a class="card reveal" href="/apps/pixeharmony/" style="--hue-a:#3D7EFF;--hue-b:#0B2A6B;--hue-bg:#080B12;--hue-soft:rgba(61,126,255,.26)" data-cat="create" data-theme="pro">
+  <div class="cover" style="--hue-a:#3D7EFF;--hue-b:#0B2A6B;--hue-bg:#080B12;--hue-soft:rgba(61,126,255,.26)">
 <div class="mock" style="padding:0;gap:0">
   <div style="display:flex;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04)">
     <span style="background:linear-gradient(160deg,#4A85FF,#2F6EF0);border-radius:5px;padding:2px 6px;font-size:9px;font-weight:700">PIXE</span>
@@ -221,11 +233,11 @@
 </div></div>
   <div class="card-body">
     <div class="card-title"><h3>PixeHarmony</h3><span class="chip">Creation</span></div>
-    <p>Photoshop 5.0&#x27;s workspace, rebuilt for HarmonyOS: 38 tools, 147 dialogs and 82 filters.</p>
-    <div class="chips"><span class="chip">ArkTS native</span><span class="chip">38 tools / 82 filters</span><span class="chip">AI assistant</span></div>
+    <p>Photoshop 5.0&#x27;s workspace, rebuilt from the floor up: 38 tools, 147 dialogs and 82 filters.</p>
+    <div class="chips"><span class="chip">38 tools</span><span class="chip">147 dialogs</span><span class="chip">82 filters</span></div>
   </div>
-</a><a class="card reveal" href="/apps/musicball/" style="--hue-a:rgba(150,88,255,.38);--hue-b:rgba(40,190,230,.28);--hue-bg:#0A0812;--hue-soft:rgba(150,88,255,.14)" data-cat="game">
-  <div class="cover" style="--hue-a:rgba(150,88,255,.38);--hue-b:rgba(40,190,230,.28);--hue-bg:#0A0812;--hue-soft:rgba(150,88,255,.14)">
+</a><a class="card reveal" href="/apps/musicball/" style="--hue-a:#FF4FD8;--hue-b:#5A1C8C;--hue-bg:#0D0614;--hue-soft:rgba(255,79,216,.26)" data-cat="game" data-theme="arcade">
+  <div class="cover" style="--hue-a:#FF4FD8;--hue-b:#5A1C8C;--hue-bg:#0D0614;--hue-soft:rgba(255,79,216,.26)">
 <div class="mock">
   <div class="mock-row"><span class="mock-title">Music Ball</span><span class="mock-spacer"></span><span class="mock-pill">Combo 68</span></div>
   <div style="flex:1;position:relative;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(180deg,rgba(150,88,255,.16),rgba(0,0,0,.36))">
@@ -238,11 +250,11 @@
 </div></div>
   <div class="card-body">
     <div class="card-title"><h3>Music Ball</h3><span class="chip">Games</span></div>
-    <p>Bounce the ball back on the beat — one codebase compiling to mini program and H5.</p>
-    <div class="chips"><span class="chip">Taro 4 · React 18</span><span class="chip">Canvas 2D</span><span class="chip">Mini program / H5</span></div>
+    <p>Bounce the ball back on the beat — playable the moment it opens, on a phone or in a browser.</p>
+    <div class="chips"><span class="chip">128 BPM setlist</span><span class="chip">touch friendly</span><span class="chip">instant play</span></div>
   </div>
 </a></div>
-    <p class="note dim">Ordered by the way the works were catalogued; categories are filters, not a ranking.</p>
+    <p class="note dim">Categories are for finding things faster, not for ranking.</p>
   </div>
 </section>
 
@@ -258,8 +270,8 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
-        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
+</svg><b>harmonyos-works</b><span>an app studio · eight works</span></a>
+        <p style="max-width:26em;font-size:13.5px">A studio collection: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, data stays on your device.</p>
       </div>
       <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
       <div><h4>Site</h4>

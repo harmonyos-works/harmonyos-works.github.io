@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私与数据 · harmonyos-works</title>
-<meta name="description" content="站点不设 Cookie、不做统计、不引用第三方脚本；各款鸿蒙应用默认离线、不注册账号，数据保存在本机。含逐应用的权限对照表。">
+<meta name="description" content="站点不设 Cookie、不做统计、不加载第三方脚本。每件作品默认离线、无需账号，数据保存在你的设备上。">
 <link rel="canonical" href="https://harmonyos-works.github.io/zh/privacy/">
 <link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="harmonyos-works">
 <meta property="og:title" content="隐私与数据 · harmonyos-works">
-<meta property="og:description" content="站点不设 Cookie、不做统计、不引用第三方脚本；各款鸿蒙应用默认离线、不注册账号，数据保存在本机。含逐应用的权限对照表。">
+<meta property="og:description" content="站点不设 Cookie、不做统计、不加载第三方脚本。每件作品默认离线、无需账号，数据保存在你的设备上。">
 <meta property="og:url" content="https://harmonyos-works.github.io/zh/privacy/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
@@ -22,7 +22,8 @@
 <link rel="stylesheet" href="/assets/style.css">
 
 </head>
-<body>
+<body data-app="">
+<div class="progress" aria-hidden="true"></div>
 <div class="aurora"></div>
 <div class="grain"></div>
 <header class="topbar">
@@ -34,9 +35,9 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-    <nav class="nav" data-nav><a href="/zh/">首页</a><a href="/zh/apps//">全部作品</a><a href="/zh/about//">关于</a><a href="/zh/privacy//">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
-    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="语言"><a href="/privacy/" lang="en" hreflang="en">EN</a><a href="/zh/privacy/" lang="zh-CN" hreflang="zh-CN" aria-current="true">中文</a><a href="/ja/privacy/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="展开导航" aria-expanded="false" data-menu>
+</svg><b>harmonyos-works</b><span>一间工作室 · 八件作品</span></a>
+    <nav class="nav" data-nav><a href="/zh/">首页</a><a href="/zh/apps/">全部作品</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="语言"><a href="/privacy/" data-lang="en" lang="en" hreflang="en">EN</a><a href="/zh/privacy/" data-lang="zh" lang="zh-CN" hreflang="zh-CN" aria-current="true">中文</a><a href="/ja/privacy/" data-lang="ja" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="展开导航" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
     </button></div>
   </div>
@@ -120,40 +121,40 @@
   <td><a class="inline-link" href="/zh/privacy/musicball/">查看条款</a></td>
 </tr></tbody>
     </table></div>
-    <div class="privacy-cards"><a href="/zh/privacy/bearledger/" style="--hue-a:rgba(255,176,74,.42)">
+    <div class="privacy-cards"><a href="/zh/privacy/bearledger/" style="--hue-a:#F0A43C">
   <span class="icon"></span>
   <span><b>小熊记账 · 隐私政策</b><small>BearLedger · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/lightsleep/" style="--hue-a:rgba(96,124,255,.40)">
+</a><a href="/zh/privacy/lightsleep/" style="--hue-a:#6E7BFF">
   <span class="icon"></span>
   <span><b>轻眠 · 隐私政策</b><small>LightSleep · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/sunpick/" style="--hue-a:rgba(246,181,0,.34)">
+</a><a href="/zh/privacy/sunpick/" style="--hue-a:#2B3ED0">
   <span class="icon"></span>
   <span><b>拾光 · 隐私政策</b><small>SunPick · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/sunlight/" style="--hue-a:rgba(24,200,170,.36)">
+</a><a href="/zh/privacy/sunlight/" style="--hue-a:#3FD3A8">
   <span class="icon"></span>
   <span><b>拾光花房 · 隐私政策</b><small>Sunlight · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/gardennotes/" style="--hue-a:rgba(236,222,196,.34)">
+</a><a href="/zh/privacy/gardennotes/" style="--hue-a:#7B4BE8">
   <span class="icon"></span>
   <span><b>花园日记 · 隐私政策</b><small>Garden Notes · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/themepack/" style="--hue-a:rgba(198,142,74,.42)">
+</a><a href="/zh/privacy/themepack/" style="--hue-a:#D9A45A">
   <span class="icon"></span>
   <span><b>铜艺工坊 · 隐私政策</b><small>ThemePack · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/pixeharmony/" style="--hue-a:rgba(61,126,255,.34)">
+</a><a href="/zh/privacy/pixeharmony/" style="--hue-a:#3D7EFF">
   <span class="icon"></span>
   <span><b>PixeHarmony · 隐私政策</b><small>PixeHarmony · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
-</a><a href="/zh/privacy/musicball/" style="--hue-a:rgba(150,88,255,.38)">
+</a><a href="/zh/privacy/musicball/" style="--hue-a:#FF4FD8">
   <span class="icon"></span>
   <span><b>音乐弹力球 · 隐私政策</b><small>Music Ball · 生效 2027-01-01</small></span>
   <span class="mock-spacer"></span><span class="dim">→</span>
 </a></div>
-    <p class="note">条款内容依据各仓库的工程配置与说明整理；如果条款与应用内展示不一致，以应用内的完整文本为准。</p>
+    <p class="note">以下内容依据各应用内的隐私说明整理；若与本页不一致，以应用内的完整文本为准。</p>
   </div>
 </section>
 
@@ -169,8 +170,8 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-        <p style="max-width:26em;font-size:13.5px">鸿蒙原生应用合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在本机。</p>
+</svg><b>harmonyos-works</b><span>一间工作室 · 八件作品</span></a>
+        <p style="max-width:26em;font-size:13.5px">一间工作室的作品合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在你的设备上。</p>
       </div>
       <div><h4>作品</h4><a href="/zh/apps/bearledger/">小熊记账</a><a href="/zh/apps/lightsleep/">轻眠</a><a href="/zh/apps/sunpick/">拾光</a><a href="/zh/apps/sunlight/">拾光花房</a><a href="/zh/apps/gardennotes/">花园日记</a><a href="/zh/apps/themepack/">铜艺工坊</a><a href="/zh/apps/pixeharmony/">PixeHarmony</a><a href="/zh/apps/musicball/">音乐弹力球</a></div>
       <div><h4>站点</h4>

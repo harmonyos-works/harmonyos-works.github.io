@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PixeHarmony · harmonyos-works</title>
-<meta name="description" content="PixeHarmony: a Photoshop 5.0-style image editor for HarmonyOS with 38 tools, 147 dialogs and 82 filters, built on a native Uint8Array pixel engine.">
+<meta name="description" content="PixeHarmony: an image editor with Photoshop 5.0&#x27;s workspace, 38 tools, 147 dialogs and 82 filters, a liquid-smooth three-pane layout and a ten-piece launch art set.">
 <link rel="canonical" href="https://harmonyos-works.github.io/apps/pixeharmony/">
 <link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/pixeharmony/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/pixeharmony/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/pixeharmony/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/pixeharmony/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="harmonyos-works">
 <meta property="og:title" content="PixeHarmony · harmonyos-works">
-<meta property="og:description" content="PixeHarmony: a Photoshop 5.0-style image editor for HarmonyOS with 38 tools, 147 dialogs and 82 filters, built on a native Uint8Array pixel engine.">
+<meta property="og:description" content="PixeHarmony: an image editor with Photoshop 5.0&#x27;s workspace, 38 tools, 147 dialogs and 82 filters, a liquid-smooth three-pane layout and a ten-piece launch art set.">
 <meta property="og:url" content="https://harmonyos-works.github.io/apps/pixeharmony/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
@@ -20,9 +20,21 @@
 <meta name="theme-color" content="#07080A">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PixeHarmony", "alternativeName": "PixeHarmony", "applicationCategory": "Creation", "operatingSystem": "HarmonyOS", "description": "A native pixel engine doing compositing and filtering on plain Uint8Arrays, with a three-pane workspace on wide screens and a touch-first layout on narrow ones.", "url": "https://harmonyos-works.github.io/apps/pixeharmony/", "inLanguage": "en", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PixeHarmony", "alternativeName": "PixeHarmony", "applicationCategory": "Creation", "description": "A three-pane workspace on wide screens, a touch-first layout on phones. Layers, selections, blend modes, filters, an AI assistant, and a launch screen with ten original artworks.", "url": "https://harmonyos-works.github.io/apps/pixeharmony/", "inLanguage": "en", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
+<script>(function(){try{
+  var want = localStorage.getItem('hw.lang');
+  if(!want){
+    var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+    var m = String(n).toLowerCase().slice(0,2);
+    want = (m === 'zh' || m === 'ja') ? m : 'en';
+  }
+  if(want !== 'en' && location.pathname.indexOf('/' + want + '/') !== 0){
+    location.replace('/' + want + location.pathname + location.search + location.hash);
+  }
+}catch(e){}})();</script>
 </head>
-<body>
+<body data-app="pro">
+<div class="progress" aria-hidden="true"></div>
 <div class="aurora"></div>
 <div class="grain"></div>
 <header class="topbar">
@@ -34,9 +46,9 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
-    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
-    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/pixeharmony/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/pixeharmony/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/pixeharmony/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
+</svg><b>harmonyos-works</b><span>an app studio · eight works</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps/">Works</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/pixeharmony/" data-lang="en" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/pixeharmony/" data-lang="zh" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/pixeharmony/" data-lang="ja" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
     </button></div>
   </div>
@@ -46,10 +58,10 @@
 <section class="detail-hero">
   <div class="wrap">
     <div class="detail-top"><a href="/">Home</a><span class="sep">/</span><a href="/apps/">Works</a><span class="sep">/</span><span>PixeHarmony</span></div>
-    <div class="detail-title"><h1>PixeHarmony</h1><span class="latin">image editing · pixel engine</span></div>
-    <p class="lead detail-lead">A native pixel engine doing compositing and filtering on plain Uint8Arrays, with a three-pane workspace on wide screens and a touch-first layout on narrow ones.</p>
-    <div class="showcase wide" style="--hue-a:rgba(61,126,255,.34);--hue-b:rgba(120,132,160,.26);--hue-soft:rgba(61,126,255,.14)">
-  <div class="showcase-wide" style="--hue-bg:#08090B">
+    <div class="detail-title"><h1>PixeHarmony</h1><span class="latin">image editor · 38 tools</span></div>
+    <p class="lead detail-lead">A three-pane workspace on wide screens, a touch-first layout on phones. Layers, selections, blend modes, filters, an AI assistant, and a launch screen with ten original artworks.</p>
+    <div class="showcase wide" style="--hue-a:#3D7EFF;--hue-b:#0B2A6B;--hue-bg:#080B12;--hue-soft:rgba(61,126,255,.26)">
+  <div class="showcase-wide" style="--hue-bg:#080B12">
 <div class="mock" style="padding:0;gap:0">
   <div style="display:flex;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04)">
     <span style="background:linear-gradient(160deg,#4A85FF,#2F6EF0);border-radius:5px;padding:2px 6px;font-size:9px;font-weight:700">PIXE</span>
@@ -78,7 +90,7 @@
 </div></div>
   <div class="showcase-caption"><div><b>38</b><span>tools</span></div><div><b>147</b><span>dialogs</span></div><div><b>82</b><span>filters</span></div></div>
 </div>
-    <div class="meta-table"><div><dt>Package</dt><dd>com.yugakhan.pixeharmony</dd></div><div><dt>SDK / form factor</dt><dd>HarmonyOS 5.0.0 (API 12) · phone / tablet / 2in1</dd></div><div><dt>Toolbox</dt><dd>38 tools, long-press reveals the rest of the group</dd></div><div><dt>Filters and adjustments</dt><dd>82 named filters all land in FilterEngine, 19 blend modes</dd></div><div><dt>Testing</dt><dd>300 logic assertions + 406 headless UI cases + 30 audits</dd></div><div><dt>Permissions</dt><dd>INTERNET only, and only once you configure the AI assistant</dd></div></div>
+    <div class="world-note"><span class="world-label">Its own world</span><p>Electric blue on near-black, square corners and mono labels — a professional tool&#x27;s discipline, with a checkerboard that stays quietly in the background.</p></div>
   </div>
 </section>
 
@@ -86,26 +98,24 @@
   <div class="wrap prose-grid">
     <div class="prose">
       <h2>What it does</h2>
-      <p>Photoshop 5.0&#x27;s workspace, rebuilt for HarmonyOS: 38 tools, 147 dialogs and 82 filters.</p>
-      <ul class="feature-list"><li><b>Pixel engine</b>Bitmaps, compositing, blending, Lanczos resampling and 82 filters all implemented on plain Uint8Arrays, so they can be tested deterministically.</li><li><b>Workspace</b>A PS5-style three-pane layout on wide screens (menu, options, toolbox, canvas, palettes, status bar) and a touch-first arrangement that still works at 360 vp.</li><li><b>Layers and selections</b>Layer groups, masks, clipping paths and 10 layer styles; rectangular, lasso, polygonal lasso and magic wand selections with four combine modes.</li><li><b>Muscle memory</b>Space-drag to pan, [ ] for brush size, X to swap colours, Tab to hide all panels and restore them exactly, Alt-click to sample.</li><li><b>AI assistant</b>Bring your own endpoint and key: 20 whitelisted tools and three gates — read-only, needs confirmation, per-turn budget.</li><li><b>Launch art</b>One of twelve design pieces at random; the editor opens after 2.6 seconds or on a tap.</li></ul>
-      <h2 style="margin-top:44px">How it is built</h2>
-      <h3>A reference to migrate against</h3><p>Migration moved file by file against a SwiftUI + PixeCore build, and every Swift file maps to a named ArkTS counterpart.</p><h3>Bugs written into gates</h3><p>Pull a real image, write to real disk, run a real touch: this caught a first-save failure, emoji truncated from long filenames, texture filters turning into a blank page on real photos, and a confirmation step bypassing read-only mode.</p><h3>Honest limits</h3><p>CMYK and Lab are mode flags with approximate conversion, not a full ICC engine; printing exports a print-ready PNG because third-party apps cannot call system printing directly.</p>
-      <h2 style="margin-top:44px">Permissions and data</h2>
+      <p>Photoshop 5.0&#x27;s workspace, rebuilt from the floor up: 38 tools, 147 dialogs and 82 filters.</p>
+      <ul class="feature-list"><li><b>Pixel engine</b>Bitmap edits, compositing, blending, resampling and 82 filters all run through one deterministic engine, so the same input always gives the same output.</li><li><b>Workspace</b>A PS5-style three-pane layout on wide screens (menu, options, toolbox, canvas, palettes, status bar) and a touch-first arrangement that still works at 360 vp.</li><li><b>Layers and selections</b>Layer groups, masks, clipping paths and 10 layer styles; rectangular, lasso, polygonal lasso and magic wand selections with four combine modes.</li><li><b>Muscle memory</b>Space-drag to pan, [ ] for brush size, X to swap colours, Tab to hide all panels and restore them exactly, Alt-click to sample.</li><li><b>AI assistant</b>Bring your own endpoint and key: 20 whitelisted tools and three gates — read-only, needs confirmation, per-turn budget.</li><li><b>Launch art</b>One of twelve design pieces at random; the editor opens after 2.6 seconds or on a tap.</li></ul>
+      <h2 style="margin-top:44px">What it touches</h2>
       <table class="matrix">
         <tbody><tr><td>What we collect, and what we do not</td><td>No personal information is collected and images are never uploaded. Documents, the recent-files list and preferences stay on this device.</td></tr><tr><td>Permissions</td><td>INTERNET is the only declared permission: the app reaches the network only when you enter your own service address and key in the AI assistant and send a request yourself.</td></tr><tr><td>Network and uploads</td><td>AI requests go to the endpoint you typed in. The key lives in local preferences, never in documents, recent files or logs, and the interface shows only a redacted form.</td></tr><tr><td>Third-party services</td><td>No third-party analytics or ads. Image reads and writes all go through the system file picker; the app does not touch the gallery directly.</td></tr><tr><td>Your rights and deletion</td><td>Help ▸ Privacy Settings withdraws consent and exits at any time; uninstalling removes local preferences and recent-file records, while images you saved to the system are untouched.</td></tr></tbody>
       </table>
-      <p class="note">The full terms live in the PixeHarmony privacy policy. <a class="inline-link" href="/privacy/pixeharmony/">→</a></p>
+      <p class="note">The full note for PixeHarmony is on its own page. <a class="inline-link" href="/privacy/pixeharmony/">→</a></p>
     </div>
     <aside>
       <div class="principle" style="padding:22px 20px">
-        <h3 style="font-size:15px">Repository</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">Source is kept in the organisation&#x27;s repositories. This site hosts no installers.</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/PixeHarmony" target="_blank" rel="noopener">Open PixeHarmony ↗</a>
-      </div>
-      <div class="principle" style="padding:22px 20px;margin-top:14px">
         <h3 style="font-size:15px">Elsewhere in the collection</h3>
         <p style="margin:6px 0 0;font-size:13.5px">ThemePack · Music Ball</p>
         <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">Back to all works</a>
+      </div>
+      <div class="principle" style="padding:22px 20px;margin-top:14px">
+        <h3 style="font-size:15px">What it touches</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">INTERNET is the only declared permission: the app reaches the network only when you enter your own service address and key in the AI assistant and send a request yourself.</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/privacy/pixeharmony/">Privacy and data →</a>
       </div>
     </aside>
   </div>
@@ -132,8 +142,8 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
-        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
+</svg><b>harmonyos-works</b><span>an app studio · eight works</span></a>
+        <p style="max-width:26em;font-size:13.5px">A studio collection: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, data stays on your device.</p>
       </div>
       <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
       <div><h4>Site</h4>
