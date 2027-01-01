@@ -1585,3 +1585,10 @@ body[data-app="paper"] .progress { background: linear-gradient(90deg,#2B3ED0,#7E
 body[data-app="arcade"] .detail-hero { overflow-x: clip; overflow-y: visible; }
 body[data-app="arcade"] .showcase { transform: none; }
 @media (min-width: 1000px) { body[data-app="arcade"] .showcase { transform: perspective(1400px) rotateX(.5deg); } }
+
+/* 日文首屏标题：避免长和文词组被折断 */
+html[lang="ja"] .hero-grid h1 { word-break: keep-all; overflow-wrap: normal; line-break: strict; }
+
+/* 隐私页双栏：窄屏折叠为单栏（原为内联样式，移动端不折叠） */
+.prose-grid--privacy { grid-template-columns: 1.6fr 1fr; }
+@media (max-width: 900px) { .prose-grid--privacy { grid-template-columns: 1fr; gap: 26px; } }
