@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私与数据 · harmonyos-works</title>
+<meta name="description" content="站点不设 Cookie、不做统计、不引用第三方脚本；各款鸿蒙应用默认离线、不注册账号，数据保存在本机。含逐应用的权限对照表。">
+<link rel="canonical" href="https://harmonyos-works.github.io/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="harmonyos-works">
+<meta property="og:title" content="隐私与数据 · harmonyos-works">
+<meta property="og:description" content="站点不设 Cookie、不做统计、不引用第三方脚本；各款鸿蒙应用默认离线、不注册账号，数据保存在本机。含逐应用的权限对照表。">
+<meta property="og:url" content="https://harmonyos-works.github.io/privacy/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080A">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<div class="aurora"></div>
+<div class="grain"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect x="1.2" y="1.2" width="29.6" height="29.6" rx="9" fill="url(#brandGrad)" stroke="rgba(255,255,255,.22)"/>
+  <path d="M9 21.5V10.5M9 16.2h9.4M18.4 21.5V10.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="8.6" r="2" fill="#fff" opacity=".85"/>
+  <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
+    <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
+  </linearGradient></defs>
+</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
+    <button class="menu-btn" type="button" aria-label="展开导航" data-menu>
+      <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
+    </button>
+    <nav class="nav" data-nav><a href="/">首页</a><a href="/apps/">全部作品</a><a href="/about/">关于</a><a href="/privacy/" aria-current="page">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="hero" style="padding-bottom:16px">
+  <div class="wrap">
+    <span class="eyebrow">Privacy</span>
+    <h1 style="font-size:clamp(30px,4.2vw,48px)">隐私与数据</h1>
+    <p class="lead" style="max-width:44em">这一页说两件事：这个网站本身会碰到你什么，以及每一款应用各自申请了哪些权限、把数据放在哪里。</p>
+    <div class="callout" style="max-width:60em">
+      <p><strong>一句话总结：</strong>站点不设 Cookie、不做访问统计、不引用第三方脚本，也没有任何表单；应用侧默认不联网、不注册账号，数据写在你的设备上。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <div class="wrap doc" style="max-width:none">
+    <div class="prose-grid" style="grid-template-columns:1.6fr 1fr">
+      <div class="prose">
+        <h2>站点隐私说明</h2>
+        <span class="updated">生效日期：2027 年 1 月 1 日</span>
+        <h3>我们收集什么</h3>
+        <p>不收集。本站是纯静态页面，没有登录、没有评论区、没有表单提交、没有 Cookie、没有 localStorage 与指纹识别代码，也没有接入任何第三方统计、广告或社交分享脚本。</p>
+        <h3>托管方会产生什么</h3>
+        <p>站点托管在 GitHub Pages。与所有静态托管一样，服务方在传输层可能记录访问所需的常规技术日志（IP、时间、请求路径、User-Agent），用于保障服务与安全，这部分由托管方的隐私政策约束，本站不接触也无法关联到具体个人。</p>
+        <h3>外链</h3>
+        <p>页面里的 GitHub 链接会把你带到外部站点，跳转后适用对方的隐私政策。</p>
+        <h3>变更</h3>
+        <p>如果本站将来加入需要处理个人数据的组件（例如留言或订阅），会在上线前更新本页并写明处理目的、范围与退出方式。</p>
+      </div>
+      <aside>
+        <div class="principle" style="padding:22px 20px">
+          <h4 style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6B7482">站点自查</h4>
+          <div class="meta-table" style="grid-template-columns:1fr;margin-top:12px">
+            <div><dt>Cookie</dt><dd>无</dd></div>
+            <div><dt>统计 / 埋点</dt><dd>无</dd></div>
+            <div><dt>第三方脚本</dt><dd>无</dd></div>
+            <div><dt>表单与账号</dt><dd>无</dd></div>
+            <div><dt>内容核对至</dt><dd>2027-01-01</dd></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><div><span class="eyebrow">Per app</span><h2 style="margin-top:10px">各应用权限对照</h2>
+      <p>同一份内容也写在每款应用的详情页里；表格只是让你一眼横着比。</p></div></div>
+    <table class="matrix">
+      <thead><tr><th>应用</th><th>申请的能力</th><th>联网与上传</th><th>条款</th></tr></thead>
+      <tbody><tr>
+  <td><a href="/apps/bearledger/">小熊记账</a></td>
+  <td>应用未声明任何权限（不含网络、存储、相机、位置、通讯录、传感器）。</td>
+  <td>不联网。工程中不存在网络请求代码，因此也不会向任何服务器发送数据。</td>
+  <td><a href="/privacy/bearledger/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/lightsleep/">轻眠</a></td>
+  <td>仅使用音频播放能力以播放随包内置的白噪音，不申请麦克风、位置、通讯录等权限。</td>
+  <td>播放与统计全部离线完成，不向服务器上传收听内容或睡眠数据。</td>
+  <td><a href="/privacy/lightsleep/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/sunpick/">拾光</a></td>
+  <td>读取环境光与温度传感器用于生长计算；无网络权限、无相机与位置权限。</td>
+  <td>全部计算与存档在本机完成，不上传传感器读数。</td>
+  <td><a href="/privacy/sunpick/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/sunlight/">拾光花房</a></td>
+  <td>环境光 / 温度 / 湿度 / 气压传感器用于生长计算；AR 功能需要相机取景，仅在你主动进入 AR 页时使用，图像不落盘、不上传。</td>
+  <td>识别在本机完成，不把相机画面或传感器读数发送出去。</td>
+  <td><a href="/privacy/sunlight/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/gardennotes/">花园日记</a></td>
+  <td>仅使用应用沙箱内的文件读写，不申请网络、相机、相册与位置权限。</td>
+  <td>不联网，不提供云同步与云端备份。</td>
+  <td><a href="/privacy/gardennotes/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/themepack/">铜艺工坊</a></td>
+  <td>不申请任何运行时权限。</td>
+  <td>不联网。</td>
+  <td><a href="/privacy/themepack/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/pixeharmony/">PixeHarmony</a></td>
+  <td>仅声明 INTERNET：只有你在「AI 助手」里填入自己的服务地址与 Key 并主动发送请求时才会联网。</td>
+  <td>AI 请求只发往你填写的 endpoint；Key 只存在本机偏好里，不进文档、不进最近文件、不进日志，界面只显示脱敏形式。</td>
+  <td><a href="/privacy/pixeharmony/">查看条款</a></td>
+</tr><tr>
+  <td><a href="/apps/musicball/">音乐弹力球</a></td>
+  <td>不申请设备权限。</td>
+  <td>游戏与曲目随包内置，离线可玩。</td>
+  <td><a href="/privacy/musicball/">查看条款</a></td>
+</tr></tbody>
+    </table>
+    <div class="privacy-cards"><a href="/privacy/bearledger/" style="--hue-a:rgba(255,176,74,.42)">
+  <span class="icon"></span>
+  <span><b>小熊记账隐私政策</b><small>BearLedger · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/lightsleep/" style="--hue-a:rgba(96,124,255,.40)">
+  <span class="icon"></span>
+  <span><b>轻眠隐私政策</b><small>LightSleep · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/sunpick/" style="--hue-a:rgba(246,181,0,.34)">
+  <span class="icon"></span>
+  <span><b>拾光隐私政策</b><small>SunPick · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/sunlight/" style="--hue-a:rgba(24,200,170,.36)">
+  <span class="icon"></span>
+  <span><b>拾光花房隐私政策</b><small>Sunlight · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/gardennotes/" style="--hue-a:rgba(236,222,196,.34)">
+  <span class="icon"></span>
+  <span><b>花园日记隐私政策</b><small>Garden Notes · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/themepack/" style="--hue-a:rgba(198,142,74,.42)">
+  <span class="icon"></span>
+  <span><b>铜艺工坊隐私政策</b><small>ThemePack · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/pixeharmony/" style="--hue-a:rgba(61,126,255,.34)">
+  <span class="icon"></span>
+  <span><b>PixeHarmony隐私政策</b><small>Pixe Harmony · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a><a href="/privacy/musicball/" style="--hue-a:rgba(150,88,255,.38)">
+  <span class="icon"></span>
+  <span><b>音乐弹力球隐私政策</b><small>Music Ball · 生效 2027-01-01</small></span>
+  <span class="mock-spacer"></span><span class="dim">→</span>
+</a></div>
+    <p style="font-size:13px;margin-top:18px">条款内容依据各仓库的工程配置与说明整理；如果条款与应用内展示不一致，以应用内的完整文本为准。</p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect x="1.2" y="1.2" width="29.6" height="29.6" rx="9" fill="url(#brandGrad)" stroke="rgba(255,255,255,.22)"/>
+  <path d="M9 21.5V10.5M9 16.2h9.4M18.4 21.5V10.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="8.6" r="2" fill="#fff" opacity=".85"/>
+  <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
+    <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
+  </linearGradient></defs>
+</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
+        <p style="max-width:26em;font-size:13.5px">鸿蒙原生应用合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在本机。</p>
+      </div>
+      <div><h4>作品</h4><a href="/apps/bearledger/">小熊记账</a><a href="/apps/lightsleep/">轻眠</a><a href="/apps/sunpick/">拾光</a><a href="/apps/sunlight/">拾光花房</a><a href="/apps/gardennotes/">花园日记</a><a href="/apps/themepack/">铜艺工坊</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">音乐弹力球</a></div>
+      <div><h4>站点</h4>
+        <a href="/apps/">全部作品</a>
+        <a href="/about/">关于本站</a>
+        <a href="/privacy/">隐私与数据</a>
+      </div>
+      <div><h4>仓库</h4>
+        <a href="https://github.com/harmonyos-works" target="_blank" rel="noopener">github.com/harmonyos-works ↗</a>
+        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">反馈与问题 ↗</a>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026–2027 harmonyos-works · 内容核对至 2027-01-01</span>
+      <span>本站为作品展示站点，不托管任何安装包、不提供下载、不收集访客数据 · <a href="/privacy/">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
