@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>このサイトについて · harmonyos-works</title>
+<meta name="description" content="harmonyos-worksはHarmonyOSネイティブアプリの作品集。ArkTSネイティブ、サードパーティSDKなし、データは端末の中、可能な限りオフライン。">
+<link rel="canonical" href="https://harmonyos-works.github.io/ja/about/">
+<link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/about/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/about/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/about/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="harmonyos-works">
+<meta property="og:title" content="このサイトについて · harmonyos-works">
+<meta property="og:description" content="harmonyos-worksはHarmonyOSネイティブアプリの作品集。ArkTSネイティブ、サードパーティSDKなし、データは端末の中、可能な限りオフライン。">
+<meta property="og:url" content="https://harmonyos-works.github.io/ja/about/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080A">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+
+</head>
+<body>
+<div class="aurora"></div>
+<div class="grain"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/ja/"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect x="1.2" y="1.2" width="29.6" height="29.6" rx="9" fill="url(#brandGrad)" stroke="rgba(255,255,255,.22)"/>
+  <path d="M9 21.5V10.5M9 16.2h9.4M18.4 21.5V10.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="8.6" r="2" fill="#fff" opacity=".85"/>
+  <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
+    <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
+  </linearGradient></defs>
+</svg><b>harmonyos-works</b><span>HarmonyOS ネイティブアプリ</span></a>
+    <nav class="nav" data-nav><a href="/ja/">ホーム</a><a href="/ja/apps//">作品一覧</a><a href="/ja/about//">このサイト</a><a href="/ja/privacy//">プライバシー</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="言語"><a href="/about/" lang="en" hreflang="en">EN</a><a href="/zh/about/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/about/" lang="ja" hreflang="ja" aria-current="true">日本語</a></div><button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu>
+      <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
+    </button></div>
+  </div>
+</header>
+<main>
+
+<section class="hero" style="padding-bottom:16px">
+  <div class="wrap">
+    <span class="eyebrow">About</span>
+    <h1 class="h1-sub">harmonyos-works について</h1>
+    <p class="lead" style="max-width:44em">HarmonyOSネイティブアプリの作品集です。アカウントもクラウドも解析もありません。どのアプリも単一端末・オフライン・最小限の権限で作り、その方針をこのサイトで明示しています。</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:24px">
+  <div class="wrap prose-grid" style="grid-template-columns:1.5fr 1fr">
+    <div class="prose">
+      <h2>なぜこれらのアプリを作ったのか</h2><p>ほとんどは小さな不便から始まりました。二日目には開かなくなる家計簿アプリ、雨音を鳴らすのに通信を要求する睡眠アプリ、写真は何千枚もあるのにHarmonyOSでまともに動くエディタがない端末。まず「オフラインで、ちゃんと作れるか」を問い、そこから機能を逆算しています。</p><h2>共通していること</h2><p class='bullet-line'><strong>ArkTS + ArkUI ネイティブ。</strong>WebViewを被せず、アニメーションはOSの描画パイプラインへ。本物の光や屈折が必要な箇所はC++ / GLES 3まで降ります。</p><p class='bullet-line'><strong>サードパーティSDKなし。</strong>書けるものは自分で書きます。クマの24モーション、線画の植物、ピクセル合成とフィルタのカーネルまで。</p><p class='bullet-line'><strong>データは既定で端末内。</strong>保存はシステムのPreferencesかアプリのサンドボックス。アンインストールで消えます。クラウド同期は不要なので作りません。</p><p class='bullet-line'><strong>オフラインで済むなら通信しない。</strong>外部通信が必要なのはPixeHarmonyのAIアシスタントだけ。しかも自分で入力したエンドポイントにしか繋ぎません。</p><h2>品質の担保</h2><p>実機もコンパイラもない環境では「それらしく見える」に意味はありません。だから各リポジトリに再実行可能なスクリプトを置いています。インポートとページ登録の静的検査、ロジックのアサーション、フロー検査（ページ到達性・遷移先・保存キー）、UX検査（最小文字サイズ・タップ領域）、コントラスト検査、大量データの負荷テスト、提出前チェック。壊せばスクリプトが先に赤くなります。</p><p>このサイトも同じ規律です。事実はすべて各リポジトリのREADMEとプロジェクト設定から取り、インターフェース図はCSSとSVGで描いた構造図です。端末のスクリーンショットを装ったものはありません。</p><h2>連絡先</h2><p>不具合や提案はGitHub Issuesへ。サイトと各作品のソースは組織のリポジトリにあります。</p>
+      <div class="hero-actions" style="margin-top:8px">
+        <a class="btn btn-primary" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">組織のページを開く ↗</a>
+        <a class="btn" href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Issueを送る ↗</a>
+      </div>
+    </div>
+    <aside>
+      <div class="principle" style="padding:22px 20px">
+        <h4 class="aside-label">スナップショット</h4>
+        <div class="meta-table" style="grid-template-columns:1fr;margin-top:12px"><div><dt>作品数</dt><dd>8本</dd></div><div><dt>主な技術</dt><dd>ArkTS / ArkUI、C++ + GLES 3</dd></div><div><dt>内容の確認</dt><dd>2027年1月1日</dd></div><div><dt>サイトの性質</dt><dd>作品紹介（インストーラ配布なし）</dd></div></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="principles"><div class="principle reveal"><h3>ネイティブ優先</h3><p>すべてArkTS / ArkUIのネイティブ実装。WebViewを被せず、アニメーションはOSの描画パイプラインに乗せ、本物の光が必要な箇所はGLES 3まで降ります。</p></div><div class="principle reveal"><h3>データは端末の中に</h3><p>アカウントもクラウドもありません。オフラインで済むならオフラインです。外部と通信するのは、自分で設定したAIのエンドポイントだけ。</p></div><div class="principle reveal"><h3>品質をゲートとして書く</h3><p>各リポジトリに再実行できる自己検査を用意しています。静的解析、ロジックのアサーション、フロー検査、コントラスト検査、負荷テスト、ストア提出前チェック。壊せばその場で赤くなります。</p></div></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/ja/" style="margin-bottom:12px"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <rect x="1.2" y="1.2" width="29.6" height="29.6" rx="9" fill="url(#brandGrad)" stroke="rgba(255,255,255,.22)"/>
+  <path d="M9 21.5V10.5M9 16.2h9.4M18.4 21.5V10.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="8.6" r="2" fill="#fff" opacity=".85"/>
+  <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
+    <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
+  </linearGradient></defs>
+</svg><b>harmonyos-works</b><span>HarmonyOS ネイティブアプリ</span></a>
+        <p style="max-width:26em;font-size:13.5px">HarmonyOSネイティブアプリの作品集：家計簿、睡眠、光で育つ植物、手描きの日記、テーマ、画像エディタ、リズムゲーム。すべてオフライン優先で、データは端末の中に残ります。</p>
+      </div>
+      <div><h4>作品</h4><a href="/ja/apps/bearledger/">BearLedger</a><a href="/ja/apps/lightsleep/">LightSleep</a><a href="/ja/apps/sunpick/">SunPick</a><a href="/ja/apps/sunlight/">Sunlight</a><a href="/ja/apps/gardennotes/">Garden Notes</a><a href="/ja/apps/themepack/">ThemePack</a><a href="/ja/apps/pixeharmony/">PixeHarmony</a><a href="/ja/apps/musicball/">Music Ball</a></div>
+      <div><h4>サイト</h4>
+        <a href="/ja/apps/">作品一覧</a>
+        <a href="/ja/about/">このサイトについて</a>
+        <a href="/ja/privacy/">プライバシーとデータ</a>
+      </div>
+      <div><h4>リポジトリ</h4>
+        <a href="https://github.com/harmonyos-works" target="_blank" rel="noopener">github.com/harmonyos-works ↗</a>
+        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Issue・フィードバック ↗</a>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026–2027 harmonyos-works · 2027年1月1日 時点の内容</span>
+      <span>作品紹介のサイトです。インストーラの配布・ダウンロード・訪問者のデータ収集は行いません · <a href="/ja/privacy/">プライバシー</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

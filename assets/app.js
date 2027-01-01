@@ -1,4 +1,6 @@
 (function () {
+  document.documentElement.classList.add('anim');
+
   // mobile nav
   var btn = document.querySelector("[data-menu]");
   var nav = document.querySelector("[data-nav]");
@@ -42,7 +44,7 @@
         var cat = f.getAttribute("data-filter");
         filters.forEach(function (x) { x.setAttribute("aria-pressed", x === f ? "true" : "false"); });
         Array.prototype.forEach.call(grid.children, function (cardItem) {
-          var match = cat === "全部" || cardItem.getAttribute("data-cat") === cat;
+          var match = cat === "all" || cardItem.getAttribute("data-cat") === cat;
           cardItem.style.display = match ? "" : "none";
         });
       });

@@ -1,23 +1,26 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>拾光花房 Sunlight · harmonyos-works</title>
-<meta name="description" content="拾光花房（Sunlight）：原生 GLES3 渲染的玻璃花罐，AR 里把花种在笔记本的 logo 上。 以 ArkTS 原生实现，ArkTS + C++。">
+<title>Sunlight · harmonyos-works</title>
+<meta name="description" content="Sunlight: a glass greenhouse jar rendered with native GLES3 through a self-built libbloomgl.so, with sensor-driven growth and AR anchoring on laptop logos.">
 <link rel="canonical" href="https://harmonyos-works.github.io/apps/sunlight/">
+<link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunlight/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunlight/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunlight/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunlight/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="harmonyos-works">
-<meta property="og:title" content="拾光花房 Sunlight · harmonyos-works">
-<meta property="og:description" content="拾光花房（Sunlight）：原生 GLES3 渲染的玻璃花罐，AR 里把花种在笔记本的 logo 上。 以 ArkTS 原生实现，ArkTS + C++。">
+<meta property="og:title" content="Sunlight · harmonyos-works">
+<meta property="og:description" content="Sunlight: a glass greenhouse jar rendered with native GLES3 through a self-built libbloomgl.so, with sensor-driven growth and AR anchoring on laptop logos.">
 <meta property="og:url" content="https://harmonyos-works.github.io/apps/sunlight/">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.svg">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080A">
-<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "拾光花房", "alternateName": "Sunlight", "applicationCategory": "生活", "operatingSystem": "HarmonyOS", "description": "XComponent 加载自研 libbloomgl.so，在独立渲染线程里建 EGL 上下文画 3D 花罐；传感器、商店、图鉴、团队全息一整套。", "url": "https://harmonyos-works.github.io/apps/sunlight/", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sunlight", "alternativeName": "Sunlight", "applicationCategory": "Life", "operatingSystem": "HarmonyOS", "description": "XComponent loads a self-built libbloomgl.so and draws the 3D jar on its own render thread with an EGL context. Sensors, shop, atlas and a team panel come with it.", "url": "https://harmonyos-works.github.io/apps/sunlight/", "inLanguage": "en", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
 </head>
 <body>
 <div class="aurora"></div>
@@ -31,25 +34,25 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-    <button class="menu-btn" type="button" aria-label="展开导航" data-menu>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/sunlight/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/sunlight/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/sunlight/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
-    </button>
-    <nav class="nav" data-nav><a href="/">首页</a><a href="/apps/" aria-current="page">全部作品</a><a href="/about/">关于</a><a href="/privacy/">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    </button></div>
   </div>
 </header>
 <main>
 
 <section class="detail-hero">
   <div class="wrap">
-    <div class="detail-top"><a href="/">首页</a><span class="sep">/</span><a href="/apps/">全部作品</a><span class="sep">/</span><span>拾光花房</span></div>
-    <div class="detail-title"><h1>拾光花房</h1><span class="latin">Sunlight</span></div>
-    <p class="lead detail-lead">XComponent 加载自研 libbloomgl.so，在独立渲染线程里建 EGL 上下文画 3D 花罐；传感器、商店、图鉴、团队全息一整套。</p>
+    <div class="detail-top"><a href="/">Home</a><span class="sep">/</span><a href="/apps/">Works</a><span class="sep">/</span><span>Sunlight</span></div>
+    <div class="detail-title"><h1>Sunlight</h1><span class="latin">3D growth · AR anchoring</span></div>
+    <p class="lead detail-lead">XComponent loads a self-built libbloomgl.so and draws the 3D jar on its own render thread with an EGL context. Sensors, shop, atlas and a team panel come with it.</p>
     <div class="showcase" style="--hue-a:rgba(24,200,170,.36);--hue-b:rgba(61,126,255,.30);--hue-soft:rgba(24,200,170,.13)">
   <div class="phone"><div class="phone-in" style="--hue-bg:#07110F">
 <div class="mock">
-  <div class="mock-row"><span class="mock-title">拾光花房</span><span class="mock-spacer"></span><span class="mock-pill">AR</span></div>
-  <div style="flex:1;position:relative;display:grid;place-items:center">
+  <div class="mock-row"><span class="mock-title">Sunlight</span><span class="mock-spacer"></span><span class="mock-pill">AR</span></div>
+  <div style="flex:1;min-height:0;position:relative;display:grid;place-items:center">
     <svg viewBox="0 0 180 110" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
       <defs>
         <radialGradient id="jar" cx="35%" cy="25%" r="80%">
@@ -71,44 +74,44 @@
       <path d="M90 46c9 0 14-6 14-12-8-1-14 5-14 12Z" fill="#54E0A0" opacity=".7"/>
     </svg>
   </div>
-  <div class="mock-row" style="gap:6px"><span class="mock-pill">8,420 lx</span><span class="mock-pill">21.6 ℃</span><span class="mock-spacer"></span><span class="mock-sub">抽枝 · 34%</span></div>
+  <div class="mock-row" style="gap:6px"><span class="mock-pill">8,420 lx</span><span class="mock-pill">21.6 ℃</span><span class="mock-spacer"></span><span class="mock-sub">Branching · 34%</span></div>
 </div></div></div>
   <div class="showcase-side">
     <span class="eyebrow">Interface study</span>
-    <h3 style="font-size:20px;margin:12px 0 6px">界面结构示意</h3>
-    <p style="font-size:13.5px;max-width:26em">用 CSS 与 SVG 按工程里的布局、字号与配色画出的结构示意，不是设备截图。</p>
-    <div class="showcase-stats"><div><b>1,644</b><span>行原生 C++</span></div><div><b>GLES 3</b><span>渲染管线</span></div><div><b>AR</b><span>标志识别</span></div></div>
-    <div class="chips" style="margin-top:18px"><span class="chip">ArkTS + C++</span><span class="chip">GLES 3.0</span><span class="chip">AR 识别</span></div>
+    <h3 style="font-size:20px;margin:12px 0 6px">Layout study</h3>
+    <p style="font-size:13.5px;max-width:26em">Drawn with CSS and SVG to the layout, type scale and colours found in the project. A structure study, not a device screenshot.</p>
+    <div class="showcase-stats"><div><b>1,644</b><span>lines of native C++</span></div><div><b>GLES 3</b><span>render pipeline</span></div><div><b>AR</b><span>logo anchoring</span></div></div>
+    <div class="chips" style="margin-top:18px"><span class="chip">ArkTS + C++</span><span class="chip">GLES 3.0</span><span class="chip">AR anchoring</span></div>
   </div>
 </div>
-    <div class="meta-table"><div><dt>应用包名</dt><dd>com.yahlab.lumenbloom</dd></div><div><dt>SDK / 形态</dt><dd>HarmonyOS · phone / tablet</dd></div><div><dt>渲染</dt><dd>XComponent → BloomNative → libbloomgl.so（NAPI 桥，原生 EGL / GLES3）</dd></div><div><dt>原生层</dt><dd>1,644 行 C++ 渲染代码</dd></div><div><dt>感知</dt><dd>光敏 / 温度 / 湿度 / 气压传感器 + 估算兜底</dd></div><div><dt>页面</dt><dd>花房 / 图鉴 / 任务 / AR / 我的 + 商店与浮层</dd></div></div>
+    <div class="meta-table"><div><dt>Package</dt><dd>com.yahlab.lumenbloom</dd></div><div><dt>SDK / form factor</dt><dd>HarmonyOS · phone / tablet</dd></div><div><dt>Rendering</dt><dd>XComponent → BloomNative → libbloomgl.so (NAPI bridge, native EGL / GLES3)</dd></div><div><dt>Native layer</dt><dd>1,644 lines of C++ rendering code</dd></div><div><dt>Sensing</dt><dd>Light, temperature, humidity and pressure sensors, with estimation fallback</dd></div><div><dt>Screens</dt><dd>Greenhouse / atlas / tasks / AR / profile, plus shop and overlays</dd></div></div>
   </div>
 </section>
 
 <section class="section" style="padding-top:56px">
   <div class="wrap prose-grid">
     <div class="prose">
-      <h2>它能做什么</h2>
-      <p>原生 GLES3 渲染的玻璃花罐，AR 里把花种在笔记本的 logo 上。</p>
-      <ul class="feature-list"><li><b>3D 玻璃花罐</b>花罐、陶盆与团队全息形象都在独立渲染线程里用 OpenGL ES 3 上下文绘制，拖动画面可以旋转视角。</li><li><b>AR 落位</b>识别 Apple / SONY / HP 笔记本标志，识别成功后花罐落到标志所在位置。</li><li><b>生长与收集</b>光照与温度按同一套公式进入生长；商店区分拥有与装备，皮肤会改全页配色。</li><li><b>钟任务时间</b>当前光强与温度做成真仪器：指针带弹簧缓动，温度计液柱用遮罩裁切。</li><li><b>图鉴与任务</b>种子、花器、背景、昆虫四类收集进度，任务页把每日目标摆在同一屏。</li><li><b>团队</b>「我的」里内嵌制作团队与帮助，无需跳出应用。</li></ul>
-      <h2 style="margin-top:44px">做法与取舍</h2>
-      <h3>为什么用原生渲染</h3><p>玻璃罐要有厚度、折射和真正的光影，ArkUI 的 2D 能力画不出来，所以把渲染下沉到 C++ 与 GLES3。</p><h3>传感器优先、兜底其次</h3><p>有真机传感器就读真实环境，没有就给稳定估算值，模拟器上数字不会乱跳。</p><h3>设计稿还原</h3><p>界面按功能中心、钟任务、AR 识别与团队协作六张设计图还原，页面切换统一为 3D 翻转。</p>
-      <h2 style="margin-top:44px">权限与数据</h2>
+      <h2>What it does</h2>
+      <p>A glass jar rendered by native GLES3 — and in AR you can plant the flower on a laptop&#x27;s logo.</p>
+      <ul class="feature-list"><li><b>A 3D glass jar</b>Jar, clay pot and the team&#x27;s hologram are drawn with an OpenGL ES 3 context on a dedicated render thread; drag the view to rotate it.</li><li><b>AR anchoring</b>Recognises Apple, SONY and HP laptop logos, then places the jar where the logo sits.</li><li><b>Growth and collecting</b>Light and temperature feed one shared formula; the shop separates owned from equipped, and skins recolour the whole page.</li><li><b>Instrument-grade gauges</b>Live light and temperature drawn as real instruments: a spring-eased needle and a masked thermometer column.</li><li><b>Atlas and tasks</b>Four collections — seeds, vessels, backdrops, insects — with daily goals on one screen.</li><li><b>Team in-app</b>The crew and help live inside the profile tab; there is no reason to leave the app to read them.</li></ul>
+      <h2 style="margin-top:44px">How it is built</h2>
+      <h3>Why native rendering</h3><p>A glass jar needs thickness, refraction and real light and shadow; 2D ArkUI cannot draw that, so rendering moves down into C++ and GLES3.</p><h3>Sensors first, estimation second</h3><p>A real device supplies real environment readings; without one, values are estimated stably so nothing jumps around on an emulator.</p><h3>Built to the design boards</h3><p>Screens follow six design boards — the function hub, task clock, AR recognition and team pages — with a 3D flip shared across navigation.</p>
+      <h2 style="margin-top:44px">Permissions and data</h2>
       <table class="matrix">
-        <tbody><tr><td>收集的信息</td><td>不收集个人信息。养成进度、已购花器与图鉴状态保存在本机沙箱。</td></tr><tr><td>权限</td><td>环境光 / 温度 / 湿度 / 气压传感器用于生长计算；AR 功能需要相机取景，仅在你主动进入 AR 页时使用，图像不落盘、不上传。</td></tr><tr><td>联网与上传</td><td>识别在本机完成，不把相机画面或传感器读数发送出去。</td></tr><tr><td>第三方</td><td>无第三方 SDK、无广告与统计。</td></tr><tr><td>删除方式</td><td>卸载应用或在系统设置中清除数据即可删除全部本地状态。</td></tr></tbody>
+        <tbody><tr><td>What we collect, and what we do not</td><td>No personal information is collected. Growth progress, purchased vessels and atlas state live in the app sandbox.</td></tr><tr><td>Permissions</td><td>Light, temperature, humidity and pressure sensors feed the growth calculation. AR needs the camera, used only while you are on the AR screen; frames are never written to disk or uploaded.</td></tr><tr><td>Network and uploads</td><td>Recognition runs on the device; camera frames and sensor readings are never sent out.</td></tr><tr><td>Third-party services</td><td>No third-party SDK, no ads and no analytics.</td></tr><tr><td>Your rights and deletion</td><td>Uninstall the app or clear its data in system settings to remove all local state.</td></tr></tbody>
       </table>
-      <p style="font-size:13px">完整的隐私条款见 <a href="/privacy/sunlight/" style="color:#DCE2EA;border-bottom:1px solid rgba(255,255,255,.24)">拾光花房隐私政策</a>。</p>
+      <p class="note">The full terms live in the Sunlight privacy policy. <a class="inline-link" href="/privacy/sunlight/">→</a></p>
     </div>
     <aside>
       <div class="principle" style="padding:22px 20px">
-        <h3 style="font-size:15px">仓库</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">源码在组织仓库里维护，站内不提供安装包下载。</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/Sunlight" target="_blank" rel="noopener">查看 Sunlight ↗</a>
+        <h3 style="font-size:15px">Repository</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">Source is kept in the organisation&#x27;s repositories. This site hosts no installers.</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/Sunlight" target="_blank" rel="noopener">Open Sunlight ↗</a>
       </div>
       <div class="principle" style="padding:22px 20px;margin-top:14px">
-        <h3 style="font-size:15px">同站其他作品</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">拾光 · 花园日记</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">回到全部作品</a>
+        <h3 style="font-size:15px">Elsewhere in the collection</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">SunPick · Garden Notes</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">Back to all works</a>
       </div>
     </aside>
   </div>
@@ -117,8 +120,8 @@
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="next-prev">
-      <a href="/apps/sunpick/"><small>上一款</small><b>← 拾光</b></a>
-      <a href="/apps/gardennotes/" style="text-align:right"><small>下一款</small><b>花园日记 →</b></a>
+      <a href="/apps/sunpick/"><small>Previous</small><b>← SunPick</b></a>
+      <a href="/apps/gardennotes/" style="text-align:right"><small>Next</small><b>Garden Notes →</b></a>
     </div>
   </div>
 </section>
@@ -135,26 +138,26 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-        <p style="max-width:26em;font-size:13.5px">鸿蒙原生应用合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在本机。</p>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
       </div>
-      <div><h4>作品</h4><a href="/apps/bearledger/">小熊记账</a><a href="/apps/lightsleep/">轻眠</a><a href="/apps/sunpick/">拾光</a><a href="/apps/sunlight/">拾光花房</a><a href="/apps/gardennotes/">花园日记</a><a href="/apps/themepack/">铜艺工坊</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">音乐弹力球</a></div>
-      <div><h4>站点</h4>
-        <a href="/apps/">全部作品</a>
-        <a href="/about/">关于本站</a>
-        <a href="/privacy/">隐私与数据</a>
+      <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
+      <div><h4>Site</h4>
+        <a href="/apps/">All works</a>
+        <a href="/about/">About this site</a>
+        <a href="/privacy/">Privacy and data</a>
       </div>
-      <div><h4>仓库</h4>
+      <div><h4>Repositories</h4>
         <a href="https://github.com/harmonyos-works" target="_blank" rel="noopener">github.com/harmonyos-works ↗</a>
-        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">反馈与问题 ↗</a>
+        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Issues and feedback ↗</a>
       </div>
     </div>
     <div class="footer-note">
-      <span>© 2026–2027 harmonyos-works · 内容核对至 2027-01-01</span>
-      <span>本站为作品展示站点，不托管任何安装包、不提供下载、不收集访客数据 · <a href="/privacy/">隐私说明</a></span>
+      <span>© 2026–2027 harmonyos-works · content checked January 1, 2027</span>
+      <span>A showcase, not a store: no installers hosted, no downloads, no visitor data collected. · <a href="/privacy/">Privacy note</a></span>
     </div>
   </div>
 </footer>
-<script src="../../assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

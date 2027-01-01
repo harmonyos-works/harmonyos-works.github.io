@@ -1,23 +1,483 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://harmonyos-works.github.io/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/about/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/bearledger/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/lightsleep/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/sunpick/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/sunlight/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/gardennotes/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/themepack/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/pixeharmony/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/apps/musicball/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/bearledger/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/lightsleep/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/sunpick/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/sunlight/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/gardennotes/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/themepack/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/pixeharmony/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://harmonyos-works.github.io/privacy/musicball/</loc><lastmod>2027-01-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://harmonyos-works.github.io/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/bearledger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/bearledger/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/bearledger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/bearledger/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/bearledger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/bearledger/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/lightsleep/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/lightsleep/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/lightsleep/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/lightsleep/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/lightsleep/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/lightsleep/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/sunpick/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunpick/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/sunpick/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunpick/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/sunpick/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunpick/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/sunlight/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunlight/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/sunlight/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunlight/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/sunlight/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunlight/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/gardennotes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/gardennotes/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/gardennotes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/gardennotes/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/gardennotes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/gardennotes/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/themepack/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/themepack/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/themepack/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/themepack/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/themepack/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/themepack/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/pixeharmony/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/pixeharmony/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/pixeharmony/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/pixeharmony/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/pixeharmony/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/pixeharmony/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/apps/musicball/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/musicball/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/apps/musicball/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/musicball/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/apps/musicball/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/musicball/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/about/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/about/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/about/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/bearledger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/bearledger/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/bearledger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/bearledger/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/bearledger/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/bearledger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/bearledger/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/lightsleep/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/lightsleep/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/lightsleep/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/lightsleep/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/lightsleep/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/lightsleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/lightsleep/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/sunpick/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/sunpick/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/sunpick/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/sunpick/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/sunpick/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/sunpick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/sunpick/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/sunlight/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/sunlight/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/sunlight/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/sunlight/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/sunlight/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/sunlight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/sunlight/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/gardennotes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/gardennotes/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/gardennotes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/gardennotes/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/gardennotes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/gardennotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/gardennotes/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/themepack/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/themepack/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/themepack/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/themepack/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/themepack/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/themepack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/themepack/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/pixeharmony/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/pixeharmony/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/pixeharmony/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/pixeharmony/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/pixeharmony/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/pixeharmony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/pixeharmony/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/privacy/musicball/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/musicball/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/zh/privacy/musicball/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/musicball/"/>
+  </url>
+  <url>
+    <loc>https://harmonyos-works.github.io/ja/privacy/musicball/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/privacy/musicball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/privacy/musicball/"/>
+  </url>
 </urlset>

@@ -1,23 +1,26 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>花园日记 Garden Notes · harmonyos-works</title>
-<meta name="description" content="花园日记（Garden Notes）：先画下一株生命，再写下当天心情——这一天就长在花园里了。 以 ArkTS 原生实现，ArkTS 原生。">
+<title>Garden Notes · harmonyos-works</title>
+<meta name="description" content="Garden Notes: draw a plant, write the day, and let 365 days grow into one garden. Native HarmonyOS plus a matching WeChat mini program.">
 <link rel="canonical" href="https://harmonyos-works.github.io/apps/gardennotes/">
+<link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/gardennotes/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/gardennotes/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/gardennotes/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/gardennotes/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="harmonyos-works">
-<meta property="og:title" content="花园日记 Garden Notes · harmonyos-works">
-<meta property="og:description" content="花园日记（Garden Notes）：先画下一株生命，再写下当天心情——这一天就长在花园里了。 以 ArkTS 原生实现，ArkTS 原生。">
+<meta property="og:title" content="Garden Notes · harmonyos-works">
+<meta property="og:description" content="Garden Notes: draw a plant, write the day, and let 365 days grow into one garden. Native HarmonyOS plus a matching WeChat mini program.">
 <meta property="og:url" content="https://harmonyos-works.github.io/apps/gardennotes/">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.svg">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080A">
-<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "花园日记", "alternateName": "Garden Notes", "applicationCategory": "创作", "operatingSystem": "HarmonyOS", "description": "画画 + 日记的鸿蒙应用，附一份同款微信小程序；365 天总览、长卷与野趣三种花园布局。", "url": "https://harmonyos-works.github.io/apps/gardennotes/", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Garden Notes", "alternativeName": "Garden Notes", "applicationCategory": "Creation", "operatingSystem": "HarmonyOS", "description": "A drawing-plus-diary HarmonyOS app with a matching WeChat mini program: a 365-day overview, a long scroll and three garden layouts.", "url": "https://harmonyos-works.github.io/apps/gardennotes/", "inLanguage": "en", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
 </head>
 <body>
 <div class="aurora"></div>
@@ -31,67 +34,67 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-    <button class="menu-btn" type="button" aria-label="展开导航" data-menu>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/gardennotes/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/gardennotes/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/gardennotes/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
-    </button>
-    <nav class="nav" data-nav><a href="/">首页</a><a href="/apps/" aria-current="page">全部作品</a><a href="/about/">关于</a><a href="/privacy/">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    </button></div>
   </div>
 </header>
 <main>
 
 <section class="detail-hero">
   <div class="wrap">
-    <div class="detail-top"><a href="/">首页</a><span class="sep">/</span><a href="/apps/">全部作品</a><span class="sep">/</span><span>花园日记</span></div>
-    <div class="detail-title"><h1>花园日记</h1><span class="latin">Garden Notes</span></div>
-    <p class="lead detail-lead">画画 + 日记的鸿蒙应用，附一份同款微信小程序；365 天总览、长卷与野趣三种花园布局。</p>
+    <div class="detail-top"><a href="/">Home</a><span class="sep">/</span><a href="/apps/">Works</a><span class="sep">/</span><span>Garden Notes</span></div>
+    <div class="detail-title"><h1>Garden Notes</h1><span class="latin">drawing · diary · two platforms</span></div>
+    <p class="lead detail-lead">A drawing-plus-diary HarmonyOS app with a matching WeChat mini program: a 365-day overview, a long scroll and three garden layouts.</p>
     <div class="showcase" style="--hue-a:rgba(236,222,196,.34);--hue-b:rgba(120,150,210,.28);--hue-soft:rgba(236,222,196,.10)">
   <div class="phone"><div class="phone-in" style="--hue-bg:#EBE7DD">
 <div class="mock mock-light" style="color:#1C00CA">
-  <div class="mock-row"><span class="mock-title" style="font-family:var(--font)">花园日记</span><span class="mock-spacer"></span><span class="mock-sub" style="color:rgba(28,0,202,.55)">2026</span></div>
+  <div class="mock-row"><span class="mock-title" style="font-family:var(--font)">Garden Notes</span><span class="mock-spacer"></span><span class="mock-sub" style="color:rgba(28,0,202,.55)">2026</span></div>
   <div style="flex:1;display:flex;flex-wrap:wrap;gap:4px;align-content:flex-start;padding-top:4px"><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.14)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span><span style="width:4px;height:4px;border-radius:50%;background:rgba(28,0,202,.62)"></span></div>
   <div class="mock-row" style="gap:6px">
-    <span class="mock-pill" style="background:rgba(28,0,202,.1)">364 天</span>
+    <span class="mock-pill" style="background:rgba(28,0,202,.1)">364 days</span>
     <span class="mock-spacer"></span>
-    <span class="mock-sub" style="color:rgba(28,0,202,.55)">连续 21 天</span>
+    <span class="mock-sub" style="color:rgba(28,0,202,.55)">21-day streak</span>
   </div>
 </div></div></div>
   <div class="showcase-side">
     <span class="eyebrow">Interface study</span>
-    <h3 style="font-size:20px;margin:12px 0 6px">界面结构示意</h3>
-    <p style="font-size:13.5px;max-width:26em">用 CSS 与 SVG 按工程里的布局、字号与配色画出的结构示意，不是设备截图。</p>
-    <div class="showcase-stats"><div><b>3</b><span>种花园布局</span></div><div><b>365</b><span>天总览</span></div><div><b>双端</b><span>鸿蒙 + 小程序</span></div></div>
-    <div class="chips" style="margin-top:18px"><span class="chip">ArkTS 原生</span><span class="chip">微信小程序同款</span><span class="chip">全本地存储</span></div>
+    <h3 style="font-size:20px;margin:12px 0 6px">Layout study</h3>
+    <p style="font-size:13.5px;max-width:26em">Drawn with CSS and SVG to the layout, type scale and colours found in the project. A structure study, not a device screenshot.</p>
+    <div class="showcase-stats"><div><b>3</b><span>garden layouts</span></div><div><b>365</b><span>days at a glance</span></div><div><b>2</b><span>platforms</span></div></div>
+    <div class="chips" style="margin-top:18px"><span class="chip">ArkTS native</span><span class="chip">Matching mini program</span><span class="chip">Stored locally</span></div>
   </div>
 </div>
-    <div class="meta-table"><div><dt>形态</dt><dd>HarmonyOS 应用 + 同仓库 miniprogram 微信小程序版</dd></div><div><dt>兼容版本</dt><dd>HarmonyOS NEXT API 12（5.0.0(12)）</dd></div><div><dt>页面</dt><dd>花园首页 / 画布 / 写作 / 月历 / 日记架 / 生长簿 / 标本册 / 花园册页</dd></div><div><dt>数据</dt><dd>日记与画面保存在应用本地文件</dd></div><div><dt>动效</dt><dd>expo / back / elastic / spring 时间线，按序错开的入场</dd></div><div><dt>权限</dt><dd>仅应用沙箱内文件读写</dd></div></div>
+    <div class="meta-table"><div><dt>Form</dt><dd>HarmonyOS app plus a WeChat mini program in the same repository</dd></div><div><dt>Compatibility</dt><dd>HarmonyOS NEXT API 12 (5.0.0(12))</dd></div><div><dt>Screens</dt><dd>Garden, canvas, writing, month view, diary shelf, growth log, specimen book, album</dd></div><div><dt>Data</dt><dd>Entries and drawings are kept in app-local files</dd></div><div><dt>Motion</dt><dd>expo / back / elastic / spring timelines with staggered entrances</dd></div><div><dt>Permissions</dt><dd>File access inside the app sandbox only</dd></div></div>
   </div>
 </section>
 
 <section class="section" style="padding-top:56px">
   <div class="wrap prose-grid">
     <div class="prose">
-      <h2>它能做什么</h2>
-      <p>先画下一株生命，再写下当天心情——这一天就长在花园里了。</p>
-      <ul class="feature-list"><li><b>先画后写</b>树、花、动物都能画：画笔颜色、粗细、橡皮、清空、擦除齐备；画画至少一笔，日记不能空着保存。</li><li><b>三种花园布局</b>365 天总览（14 列铺满一页）、一行长卷左右滑动、野趣花园随机高低可互相遮挡并支持拖动。</li><li><b>月历与补记</b>按月份翻看，空格子补记过去或今天，未来日期会提示还没到。</li><li><b>生长簿与标本册</b>连续天数、种类数量与收藏；标本册按小芽、小花、小树、小动物收起每天的画。</li><li><b>会动的小东西</b>小虫子会爬、萤火虫会亮、圣诞树会在纸页上轻轻动。</li><li><b>双端一致</b>小程序版与鸿蒙版共用同一套页面、画画与布局逻辑。</li></ul>
-      <h2 style="margin-top:44px">做法与取舍</h2>
-      <h3>纸面质感优先</h3><p>暖灰纸面、蓝色手写字体、浅紫卡片；写日记时画面和照片会轻轻斜放，文字用同一支蓝墨。</p><h3>动效不是装饰</h3><p>页面、格子、卡片和按钮用了接近 GSAP TweenMax 的时间线，松手后野趣花园还会顺着惯性滑一段。</p><h3>数据不出应用</h3><p>日记与画作都在本地文件里，没有账号、没有云端。</p>
-      <h2 style="margin-top:44px">权限与数据</h2>
+      <h2>What it does</h2>
+      <p>Draw a living thing, then write down how the day felt — the day grows in your garden.</p>
+      <ul class="feature-list"><li><b>Draw first, then write</b>Trees, flowers and animals: brush colour, width, eraser, clear and erase. At least one stroke is required, and an empty diary entry cannot be saved.</li><li><b>Three garden layouts</b>A 365-day overview in fourteen columns, a single long strip you scroll sideways, and a wild garden where plants sit at random heights, overlap and can be dragged.</li><li><b>Month view and backfilling</b>Page through by month, fill in a past day or today, and future dates politely say they have not arrived.</li><li><b>Growth log and specimens</b>Streaks, species counts and favourites; the specimen book files each day&#x27;s drawing under sprout, flower, tree or animal.</li><li><b>Things that move</b>Bugs crawl, fireflies glow, and the Christmas tree sways slightly on the page.</li><li><b>Two platforms, one behaviour</b>The mini program shares the same screens, drawing and layout logic as the HarmonyOS build.</li></ul>
+      <h2 style="margin-top:44px">How it is built</h2>
+      <h3>Paper first</h3><p>Warm grey paper, blue handwriting, pale lilac cards; while writing, drawings and photos tilt slightly, and the text uses that same blue ink.</p><h3>Motion is not decoration</h3><p>Screens, cells, cards and buttons run on timelines close to GSAP&#x27;s TweenMax, and the wild garden keeps sliding on inertia after you let go.</p><h3>Data does not leave the app</h3><p>Entries and drawings sit in local files. No account, no cloud.</p>
+      <h2 style="margin-top:44px">Permissions and data</h2>
       <table class="matrix">
-        <tbody><tr><td>收集的信息</td><td>不收集个人信息。日记文字、画作与收藏状态都保存在应用本地文件中。</td></tr><tr><td>权限</td><td>仅使用应用沙箱内的文件读写，不申请网络、相机、相册与位置权限。</td></tr><tr><td>联网与上传</td><td>不联网，不提供云同步与云端备份。</td></tr><tr><td>第三方</td><td>无第三方 SDK 与统计；微信小程序版的数据保存在小程序本地存储。</td></tr><tr><td>删除方式</td><td>在应用内删除对应日记，或卸载应用 / 清除应用数据，即可删除全部本地内容。</td></tr></tbody>
+        <tbody><tr><td>What we collect, and what we do not</td><td>No personal information is collected. Diary text, drawings and favourites are stored in app-local files.</td></tr><tr><td>Permissions</td><td>Only file read and write inside the app sandbox; no network, camera, gallery or location permission.</td></tr><tr><td>Network and uploads</td><td>No networking. There is no cloud sync and no cloud backup.</td></tr><tr><td>Third-party services</td><td>No third-party SDK or analytics; the mini program keeps its data in mini-program local storage.</td></tr><tr><td>Your rights and deletion</td><td>Delete an entry in the app, or uninstall the app / clear its data, to remove everything local.</td></tr></tbody>
       </table>
-      <p style="font-size:13px">完整的隐私条款见 <a href="/privacy/gardennotes/" style="color:#DCE2EA;border-bottom:1px solid rgba(255,255,255,.24)">花园日记隐私政策</a>。</p>
+      <p class="note">The full terms live in the Garden Notes privacy policy. <a class="inline-link" href="/privacy/gardennotes/">→</a></p>
     </div>
     <aside>
       <div class="principle" style="padding:22px 20px">
-        <h3 style="font-size:15px">仓库</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">源码在组织仓库里维护，站内不提供安装包下载。</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/GardenNoteS" target="_blank" rel="noopener">查看 GardenNoteS ↗</a>
+        <h3 style="font-size:15px">Repository</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">Source is kept in the organisation&#x27;s repositories. This site hosts no installers.</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/GardenNoteS" target="_blank" rel="noopener">Open GardenNoteS ↗</a>
       </div>
       <div class="principle" style="padding:22px 20px;margin-top:14px">
-        <h3 style="font-size:15px">同站其他作品</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">拾光花房 · 铜艺工坊</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">回到全部作品</a>
+        <h3 style="font-size:15px">Elsewhere in the collection</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">Sunlight · ThemePack</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">Back to all works</a>
       </div>
     </aside>
   </div>
@@ -100,8 +103,8 @@
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="next-prev">
-      <a href="/apps/sunlight/"><small>上一款</small><b>← 拾光花房</b></a>
-      <a href="/apps/themepack/" style="text-align:right"><small>下一款</small><b>铜艺工坊 →</b></a>
+      <a href="/apps/sunlight/"><small>Previous</small><b>← Sunlight</b></a>
+      <a href="/apps/themepack/" style="text-align:right"><small>Next</small><b>ThemePack →</b></a>
     </div>
   </div>
 </section>
@@ -118,26 +121,26 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-        <p style="max-width:26em;font-size:13.5px">鸿蒙原生应用合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在本机。</p>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
       </div>
-      <div><h4>作品</h4><a href="/apps/bearledger/">小熊记账</a><a href="/apps/lightsleep/">轻眠</a><a href="/apps/sunpick/">拾光</a><a href="/apps/sunlight/">拾光花房</a><a href="/apps/gardennotes/">花园日记</a><a href="/apps/themepack/">铜艺工坊</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">音乐弹力球</a></div>
-      <div><h4>站点</h4>
-        <a href="/apps/">全部作品</a>
-        <a href="/about/">关于本站</a>
-        <a href="/privacy/">隐私与数据</a>
+      <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
+      <div><h4>Site</h4>
+        <a href="/apps/">All works</a>
+        <a href="/about/">About this site</a>
+        <a href="/privacy/">Privacy and data</a>
       </div>
-      <div><h4>仓库</h4>
+      <div><h4>Repositories</h4>
         <a href="https://github.com/harmonyos-works" target="_blank" rel="noopener">github.com/harmonyos-works ↗</a>
-        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">反馈与问题 ↗</a>
+        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Issues and feedback ↗</a>
       </div>
     </div>
     <div class="footer-note">
-      <span>© 2026–2027 harmonyos-works · 内容核对至 2027-01-01</span>
-      <span>本站为作品展示站点，不托管任何安装包、不提供下载、不收集访客数据 · <a href="/privacy/">隐私说明</a></span>
+      <span>© 2026–2027 harmonyos-works · content checked January 1, 2027</span>
+      <span>A showcase, not a store: no installers hosted, no downloads, no visitor data collected. · <a href="/privacy/">Privacy note</a></span>
     </div>
   </div>
 </footer>
-<script src="../../assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

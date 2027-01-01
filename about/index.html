@@ -1,22 +1,25 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>关于 · harmonyos-works</title>
-<meta name="description" content="harmonyos-works 是一个鸿蒙原生应用合集：ArkTS 原生实现、不引第三方 SDK、数据默认留在本机、能离线就不联网。">
+<title>About · harmonyos-works</title>
+<meta name="description" content="What harmonyos-works is: ArkTS native apps, no third-party SDKs, data left on the device, offline wherever possible.">
 <link rel="canonical" href="https://harmonyos-works.github.io/about/">
+<link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/about/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/about/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/about/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/about/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="harmonyos-works">
-<meta property="og:title" content="关于 · harmonyos-works">
-<meta property="og:description" content="harmonyos-works 是一个鸿蒙原生应用合集：ArkTS 原生实现、不引第三方 SDK、数据默认留在本机、能离线就不联网。">
+<meta property="og:title" content="About · harmonyos-works">
+<meta property="og:description" content="What harmonyos-works is: ArkTS native apps, no third-party SDKs, data left on the device, offline wherever possible.">
 <meta property="og:url" content="https://harmonyos-works.github.io/about/">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.svg">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080A">
-<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
 
 </head>
 <body>
@@ -31,11 +34,11 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-    <button class="menu-btn" type="button" aria-label="展开导航" data-menu>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/about/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/about/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/about/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
-    </button>
-    <nav class="nav" data-nav><a href="/">首页</a><a href="/apps/">全部作品</a><a href="/about/" aria-current="page">关于</a><a href="/privacy/">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    </button></div>
   </div>
 </header>
 <main>
@@ -43,42 +46,24 @@
 <section class="hero" style="padding-bottom:16px">
   <div class="wrap">
     <span class="eyebrow">About</span>
-    <h1 style="font-size:clamp(30px,4.2vw,48px)">关于 harmonyos-works</h1>
-    <p class="lead" style="max-width:44em">这里是一组鸿蒙原生应用的合集。没有账号体系，没有云端，也没有埋点——每款应用都按「单机、离线、权限最小」的方式做，然后把做出来的东西放在这个站点上说清楚。</p>
+    <h1 class="h1-sub">About harmonyos-works</h1>
+    <p class="lead" style="max-width:44em">A collection of native HarmonyOS apps. No accounts, no cloud, no analytics — every app is built single-device, offline and with the smallest possible permission surface, and this site says all of that out loud.</p>
   </div>
 </section>
 
 <section class="section" style="padding-top:24px">
   <div class="wrap prose-grid" style="grid-template-columns:1.5fr 1fr">
     <div class="prose">
-      <h2>为什么会有这些应用</h2>
-      <p>这批作品大多从一个具体的小麻烦开始：记账应用第二天就不想打开、助眠应用要联网才能听雨声、相册里几千张照片却没有一个能在鸿蒙上真正干活的编辑器。于是每一款都从「能不能做成单机、做扎实」这个问题倒推功能。</p>
-      <h2 style="margin-top:36px">技术上的共同点</h2>
-      <ul>
-        <li><strong>ArkTS + ArkUI 原生</strong>：界面不套 WebView，动画走系统渲染管线，需要真实光影时直接下沉到 C++ / GLES 3。</li>
-        <li><strong>不引第三方 SDK</strong>：能自己写的就自己写，包括小熊的 24 种动作、线稿植物、像素合成与滤镜内核。</li>
-        <li><strong>数据默认留在本机</strong>：存档写在系统 Preferences 或应用沙箱文件里，卸载即消失；不提供云同步，因为不需要。</li>
-        <li><strong>能离线就不联网</strong>：需要网络的只有一处——PixeHarmony 的 AI 助手，而且只连你自己填的地址。</li>
-      </ul>
-      <h2 style="margin-top:36px">质量是怎么保证的</h2>
-      <p>没有真机、没有编译器的环境里，"看起来对"没有意义。所以每个仓库都带一组可复跑的脚本：静态检查导入与页面注册、逻辑单元断言、流程门禁（页面可达 / 跳转目标 / 存储键）、体验门禁（字号地板 / 命中区）、对比度检查、大量数据压测，以及上架体检。改坏了，脚本会先变红。</p>
-      <p>本站同样按这套规矩做：内容全部来自各仓库的真实说明与工程配置，界面示意图是用 CSS 与 SVG 画的结构示意，不是伪造的设备截图。</p>
-      <h2 style="margin-top:36px">联系</h2>
-      <p>问题与建议走 GitHub Issues；站点与作品的源码都在组织仓库里。</p>
+      <h2>Why these apps exist</h2><p>Most of the works began with one small annoyance: a bookkeeping app you stop opening on day two, a sleep app that needs a network connection before it will play rain, a phone with thousands of photos and no editor that actually works on HarmonyOS. Each one started by asking whether the thing could be done offline and done properly, then worked backwards into features.</p><h2>What they have in common</h2><p class='bullet-line'><strong>ArkTS + ArkUI native.</strong> No WebView, animation on the system pipeline, and a direct drop to C++ / GLES 3 where real light and refraction are needed.</p><p class='bullet-line'><strong>No third-party SDKs.</strong> Whatever can be written is written: the bear's 24 animations, the line-art plant, the pixel compositor and the filter kernel.</p><p class='bullet-line'><strong>Data on the device by default.</strong> Saves go into system Preferences or the app sandbox and vanish on uninstall. There is no cloud sync, because there is no need for it.</p><p class='bullet-line'><strong>Offline wherever possible.</strong> Exactly one thing needs a network — the PixeHarmony AI assistant — and only to the endpoint you type in yourself.</p><h2>How quality is held</h2><p>"Looks right" means nothing in an environment without a device or a compiler. So each repository carries re-runnable scripts: static checks on imports and page registration, logic assertions, flow gates (page reachability / navigation targets / storage keys), UX gates (minimum type size / hit targets), contrast checks, large-data stress tests and a store-readiness pass. Break something and the scripts go red first.</p><p>This site follows the same rule: every fact comes from a repository's own README or project configuration, and the interface studies are structures drawn in CSS and SVG — never a faked device screenshot.</p><h2>Contact</h2><p>Issues and suggestions go through GitHub Issues. The source for the site and for every work lives in the organisation's repositories.</p>
       <div class="hero-actions" style="margin-top:8px">
-        <a class="btn btn-primary" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">打开组织主页 ↗</a>
-        <a class="btn" href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">反馈问题 ↗</a>
+        <a class="btn btn-primary" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">Open the organisation ↗</a>
+        <a class="btn" href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Report an issue ↗</a>
       </div>
     </div>
     <aside>
       <div class="principle" style="padding:22px 20px">
-        <h4 style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6B7482">快照</h4>
-        <div class="meta-table" style="grid-template-columns:1fr;margin-top:12px">
-          <div><dt>作品数量</dt><dd>8 款</dd></div>
-          <div><dt>主力技术栈</dt><dd>ArkTS / ArkUI、C++ + GLES3</dd></div>
-          <div><dt>内容核对至</dt><dd>2027 年 1 月 1 日</dd></div>
-          <div><dt>站点性质</dt><dd>作品展示，不托管安装包</dd></div>
-        </div>
+        <h4 class="aside-label">Snapshot</h4>
+        <div class="meta-table" style="grid-template-columns:1fr;margin-top:12px"><div><dt>Works</dt><dd>8</dd></div><div><dt>Core stack</dt><dd>ArkTS / ArkUI, C++ + GLES 3</dd></div><div><dt>Content checked</dt><dd>2027-01-01</dd></div><div><dt>Site type</dt><dd>Showcase, no installers</dd></div></div>
       </div>
     </aside>
   </div>
@@ -86,7 +71,7 @@
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="principles"><div class="principle reveal"><h3>原生优先</h3><p>全部作品是 ArkTS / ArkUI 原生实现，界面不套 WebView，动画走系统渲染管线；需要真实光影时直接下沉到 GLES 3。</p></div><div class="principle reveal"><h3>数据留在本机</h3><p>没有账号体系，没有云端，能离线就不联网。需要联网的只有明确标出的那一处：你自己配置的 AI 服务地址。</p></div><div class="principle reveal"><h3>把质量写成门禁</h3><p>每个仓库都带可复跑的自检脚本：静态检查、逻辑断言、流程门禁、对比度检查、压测与上架体检，改坏了会当场变红。</p></div></div>
+    <div class="principles"><div class="principle reveal"><h3>Native first</h3><p>Every work is ArkTS / ArkUI native — no WebView, animation on the system render pipeline, and a straight drop to GLES 3 where real light matters.</p></div><div class="principle reveal"><h3>Data stays on the device</h3><p>No accounts, no cloud. If it can be offline, it is offline. Exactly one place talks to a network, and only the AI endpoint you configure yourself.</p></div><div class="principle reveal"><h3>Quality written as gates</h3><p>Each repository ships re-runnable self-checks: static analysis, logic assertions, flow gates, contrast checks, stress tests and a store-readiness pass. Break something and they turn red.</p></div></div>
   </div>
 </section>
 
@@ -102,26 +87,26 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-        <p style="max-width:26em;font-size:13.5px">鸿蒙原生应用合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在本机。</p>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
       </div>
-      <div><h4>作品</h4><a href="/apps/bearledger/">小熊记账</a><a href="/apps/lightsleep/">轻眠</a><a href="/apps/sunpick/">拾光</a><a href="/apps/sunlight/">拾光花房</a><a href="/apps/gardennotes/">花园日记</a><a href="/apps/themepack/">铜艺工坊</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">音乐弹力球</a></div>
-      <div><h4>站点</h4>
-        <a href="/apps/">全部作品</a>
-        <a href="/about/">关于本站</a>
-        <a href="/privacy/">隐私与数据</a>
+      <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
+      <div><h4>Site</h4>
+        <a href="/apps/">All works</a>
+        <a href="/about/">About this site</a>
+        <a href="/privacy/">Privacy and data</a>
       </div>
-      <div><h4>仓库</h4>
+      <div><h4>Repositories</h4>
         <a href="https://github.com/harmonyos-works" target="_blank" rel="noopener">github.com/harmonyos-works ↗</a>
-        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">反馈与问题 ↗</a>
+        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Issues and feedback ↗</a>
       </div>
     </div>
     <div class="footer-note">
-      <span>© 2026–2027 harmonyos-works · 内容核对至 2027-01-01</span>
-      <span>本站为作品展示站点，不托管任何安装包、不提供下载、不收集访客数据 · <a href="/privacy/">隐私说明</a></span>
+      <span>© 2026–2027 harmonyos-works · content checked January 1, 2027</span>
+      <span>A showcase, not a store: no installers hosted, no downloads, no visitor data collected. · <a href="/privacy/">Privacy note</a></span>
     </div>
   </div>
 </footer>
-<script src="../assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

@@ -1,23 +1,26 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>拾光 SunPick · harmonyos-works</title>
-<meta name="description" content="拾光（SunPick）：把真实窗光收进一只玻璃瓶，养一朵永远差一点点才完全盛放的花。 以 ArkTS 原生实现，ArkTS 原生。">
+<title>SunPick · harmonyos-works</title>
+<meta name="description" content="SunPick: a light-grown flower drawn as one continuous line on Canvas 2D, fed by real ambient-light and temperature sensors. 8 stages, 3,800 species.">
 <link rel="canonical" href="https://harmonyos-works.github.io/apps/sunpick/">
+<link rel="alternate" hreflang="en" href="https://harmonyos-works.github.io/apps/sunpick/"><link rel="alternate" hreflang="zh-CN" href="https://harmonyos-works.github.io/zh/apps/sunpick/"><link rel="alternate" hreflang="ja" href="https://harmonyos-works.github.io/ja/apps/sunpick/"><link rel="alternate" hreflang="x-default" href="https://harmonyos-works.github.io/apps/sunpick/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="harmonyos-works">
-<meta property="og:title" content="拾光 SunPick · harmonyos-works">
-<meta property="og:description" content="拾光（SunPick）：把真实窗光收进一只玻璃瓶，养一朵永远差一点点才完全盛放的花。 以 ArkTS 原生实现，ArkTS 原生。">
+<meta property="og:title" content="SunPick · harmonyos-works">
+<meta property="og:description" content="SunPick: a light-grown flower drawn as one continuous line on Canvas 2D, fed by real ambient-light and temperature sensors. 8 stages, 3,800 species.">
 <meta property="og:url" content="https://harmonyos-works.github.io/apps/sunpick/">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.svg">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://harmonyos-works.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080A">
-<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "拾光", "alternateName": "SunPick", "applicationCategory": "生活", "operatingSystem": "HarmonyOS", "description": "照度、温度、湿度实时进账，线稿渲染整株植物；50,597 行 ArkTS 里有一半是手写的花名与花语词库。", "url": "https://harmonyos-works.github.io/apps/sunpick/", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SunPick", "alternativeName": "SunPick", "applicationCategory": "Life", "operatingSystem": "HarmonyOS", "description": "Illuminance, temperature and humidity feed the growth, and the whole plant is drawn as one continuous line. Half of its 50,597 ArkTS lines are a hand-written species and hanakotoba vocabulary.", "url": "https://harmonyos-works.github.io/apps/sunpick/", "inLanguage": "en", "author": {"@type": "Organization", "name": "harmonyos-works", "url": "https://github.com/harmonyos-works"}}</script>
 </head>
 <body>
 <div class="aurora"></div>
@@ -31,24 +34,24 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-    <button class="menu-btn" type="button" aria-label="展开导航" data-menu>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+    <nav class="nav" data-nav><a href="/">Home</a><a href="/apps//">Works</a><a href="/about//">About</a><a href="/privacy//">Privacy</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    <div class="topbar-end"><div class="lang-switch" role="group" aria-label="Language"><a href="/apps/sunpick/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/zh/apps/sunpick/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/ja/apps/sunpick/" lang="ja" hreflang="ja">日本語</a></div><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu>
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 1h16M1 7h16M1 13h16"/></svg>
-    </button>
-    <nav class="nav" data-nav><a href="/">首页</a><a href="/apps/" aria-current="page">全部作品</a><a href="/about/">关于</a><a href="/privacy/">隐私</a><a class="nav-cta" href="https://github.com/harmonyos-works" target="_blank" rel="noopener">GitHub ↗</a></nav>
+    </button></div>
   </div>
 </header>
 <main>
 
 <section class="detail-hero">
   <div class="wrap">
-    <div class="detail-top"><a href="/">首页</a><span class="sep">/</span><a href="/apps/">全部作品</a><span class="sep">/</span><span>拾光</span></div>
-    <div class="detail-title"><h1>拾光</h1><span class="latin">SunPick</span></div>
-    <p class="lead detail-lead">照度、温度、湿度实时进账，线稿渲染整株植物；50,597 行 ArkTS 里有一半是手写的花名与花语词库。</p>
+    <div class="detail-top"><a href="/">Home</a><span class="sep">/</span><a href="/apps/">Works</a><span class="sep">/</span><span>SunPick</span></div>
+    <div class="detail-title"><h1>SunPick</h1><span class="latin">light-grown · hand-drawn</span></div>
+    <p class="lead detail-lead">Illuminance, temperature and humidity feed the growth, and the whole plant is drawn as one continuous line. Half of its 50,597 ArkTS lines are a hand-written species and hanakotoba vocabulary.</p>
     <div class="showcase" style="--hue-a:rgba(246,181,0,.34);--hue-b:rgba(63,174,47,.30);--hue-soft:rgba(246,181,0,.10)">
   <div class="phone"><div class="phone-in" style="--hue-bg:#E9E7DE">
 <div class="mock mock-light" style="color:#1C00CA">
-  <div class="mock-row"><span class="mock-title">拾光</span><span class="mock-spacer"></span><span class="mock-sub">12,480 lx</span></div>
+  <div class="mock-row"><span class="mock-title">SunPick</span><span class="mock-spacer"></span><span class="mock-sub">12,480 lx</span></div>
   <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
     <svg viewBox="0 0 200 150" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" fill="none"
          stroke="#1C00CA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -67,44 +70,44 @@
       <path d="M101 50c-2-4-6-4-8-2 1 3 4 4 8 2Z"/>
     </svg>
   </div>
-  <div class="mock-row" style="gap:6px"><span class="mock-pill">23.4 ℃</span><span class="mock-pill">含水量 58%</span><span class="mock-spacer"></span><span class="mock-sub">将满</span></div>
+  <div class="mock-row" style="gap:6px"><span class="mock-pill">23.4 ℃</span><span class="mock-pill">Water 58%</span><span class="mock-spacer"></span><span class="mock-sub">Almost full</span></div>
 </div></div></div>
   <div class="showcase-side">
     <span class="eyebrow">Interface study</span>
-    <h3 style="font-size:20px;margin:12px 0 6px">界面结构示意</h3>
-    <p style="font-size:13.5px;max-width:26em">用 CSS 与 SVG 按工程里的布局、字号与配色画出的结构示意，不是设备截图。</p>
-    <div class="showcase-stats"><div><b>50,597</b><span>行 ArkTS</span></div><div><b>8</b><span>段花季</span></div><div><b>3,800</b><span>个品种词条</span></div></div>
-    <div class="chips" style="margin-top:18px"><span class="chip">ArkTS 原生</span><span class="chip">Canvas 2D 线稿</span><span class="chip">传感器驱动</span></div>
+    <h3 style="font-size:20px;margin:12px 0 6px">Layout study</h3>
+    <p style="font-size:13.5px;max-width:26em">Drawn with CSS and SVG to the layout, type scale and colours found in the project. A structure study, not a device screenshot.</p>
+    <div class="showcase-stats"><div><b>50,597</b><span>ArkTS lines</span></div><div><b>8</b><span>flower stages</span></div><div><b>3,800</b><span>species entries</span></div></div>
+    <div class="chips" style="margin-top:18px"><span class="chip">ArkTS native</span><span class="chip">Canvas 2D line art</span><span class="chip">Sensor-driven</span></div>
   </div>
 </div>
-    <div class="meta-table"><div><dt>应用包名</dt><dd>com.yah.sunpick</dd></div><div><dt>版本</dt><dd>1.0.0（versionCode 1000000）</dd></div><div><dt>SDK / 形态</dt><dd>HarmonyOS · compatibleSdkVersion 26.0.0 · 单 entry 模块</dd></div><div><dt>代码规模</dt><dd>25 个 .ets · 50,597 行（其中 45,647 行为生成词库）</dd></div><div><dt>感知</dt><dd>环境光 / 温度 / 湿度传感器，无传感器时稳定模拟值</dd></div><div><dt>第三方依赖</dt><dd>无</dd></div></div>
+    <div class="meta-table"><div><dt>Package</dt><dd>com.yah.sunpick</dd></div><div><dt>Version</dt><dd>1.0.0 (versionCode 1000000)</dd></div><div><dt>SDK / form factor</dt><dd>HarmonyOS · compatibleSdkVersion 26.0.0 · single entry module</dd></div><div><dt>Code size</dt><dd>25 .ets files · 50,597 lines (45,647 of them a generated lexicon)</dd></div><div><dt>Sensing</dt><dd>Ambient light, temperature and humidity; stable simulated values without sensors</dd></div><div><dt>Third-party dependencies</dt><dd>None</dd></div></div>
   </div>
 </section>
 
 <section class="section" style="padding-top:56px">
   <div class="wrap prose-grid">
     <div class="prose">
-      <h2>它能做什么</h2>
-      <p>把真实窗光收进一只玻璃瓶，养一朵永远差一点点才完全盛放的花。</p>
-      <ul class="feature-list"><li><b>一条不断的线</b>整株植物、玻璃瓶和桌面都画在 Canvas 2D 上：清纸、太阳、地面、罐子、土、茎叶、花，全部 round 笔触，手抖用固定 seed 保证不逐帧闪烁。</li><li><b>生长公式</b>S =（g/10 + w/50）× t × X：光照按 0.62 次幂折算、雨天系数 0.5、上限 0.985 渐近逼近，永远到不了满。</li><li><b>八段花季</b>种子、破土、幼苗、抽枝、结苞、初绽、盛开、将满，每段有自己的气泡文案。</li><li><b>商店与图鉴</b>种子、花器、背景、小生灵四类收集；花器影响透光与保温，背景决定光的入射方向。</li><li><b>仪器页</b>对数刻度照度表、温度条与生长公式逐项拆解，看得出今天的光为什么只长这一点。</li><li><b>离线补偿</b>最多补 72 小时，每天最多算 6 小时有效光，出差回来花不会白等。</li></ul>
-      <h2 style="margin-top:44px">做法与取舍</h2>
-      <h3>设计参考</h3><p>界面语言参考手写日记：浅灰纸底、淡紫玻璃卡、唯一的靛蓝墨、大圆角、单线涂鸦。</p><h3>词库是生成的</h3><p>花名、拉丁名、科名三者对齐的 3,800 个品种与配套故事，由脚本按固定 seed 生成，改词库重跑而不是手改。</p><h3>真机与模拟器的差别</h3><p>模拟器没有光传感器，读数会回落到稳定模拟值；接真机后照度直接进账。</p>
-      <h2 style="margin-top:44px">权限与数据</h2>
+      <h2>What it does</h2>
+      <p>Bottle real window light, and grow a flower that is always one step short of full bloom.</p>
+      <ul class="feature-list"><li><b>One unbroken line</b>The plant, the jar and the desk are all drawn on Canvas 2D — paper wash, sun, ground, jar, soil, stem and leaves, flower — with round strokes and a fixed seed so it never flickers frame to frame.</li><li><b>The growth formula</b>S = (g/10 + w/50) × t × X: light folded by a 0.62 power, a 0.5 rain factor, and a 0.985 asymptote, so it can never quite reach full.</li><li><b>Eight stages</b>Seed, breaking ground, seedling, branching, budding, first bloom, full bloom, almost full — each with its own bubble of copy.</li><li><b>Shop and atlas</b>Seeds, vessels, backdrops and small creatures to collect; vessels change light transmission and warmth, backdrops decide the angle light arrives from.</li><li><b>Instrument page</b>A logarithmic illuminance dial, a temperature bar and the formula broken into terms, so you can see why today&#x27;s light only bought this much growth.</li><li><b>Offline catch-up</b>Up to 72 hours of backlog, six effective hours a day at most, so a business trip does not leave the plant waiting for nothing.</li></ul>
+      <h2 style="margin-top:44px">How it is built</h2>
+      <h3>Design reference</h3><p>The interface borrows from a handwritten diary: pale grey paper, faint lilac glass cards, a single indigo ink, large radii and one-line doodles.</p><h3>The lexicon is generated</h3><p>3,800 species with name, Latin name and family aligned to a matching story, produced by script from a fixed seed — change the seed and rerun rather than editing by hand.</p><h3>Device versus emulator</h3><p>An emulator has no light sensor, so readings fall back to stable simulated values; on a real device the illuminance count starts immediately.</p>
+      <h2 style="margin-top:44px">Permissions and data</h2>
       <table class="matrix">
-        <tbody><tr><td>收集的信息</td><td>不收集个人信息。存档（光币、湿度、已购花器、图鉴进度）只写在本机 preferences。</td></tr><tr><td>权限</td><td>读取环境光与温度传感器用于生长计算；无网络权限、无相机与位置权限。</td></tr><tr><td>联网与上传</td><td>全部计算与存档在本机完成，不上传传感器读数。</td></tr><tr><td>第三方</td><td>无第三方 SDK 与统计。</td></tr><tr><td>删除方式</td><td>「更多 → 重新开始」可清空存档，卸载应用同样会删除全部本地数据。</td></tr></tbody>
+        <tbody><tr><td>What we collect, and what we do not</td><td>No personal information is collected. The save (light coins, moisture, purchased vessels, atlas progress) is written to local preferences only.</td></tr><tr><td>Permissions</td><td>Ambient light and temperature sensors, used for the growth calculation. No network, camera or location permission.</td></tr><tr><td>Network and uploads</td><td>All computation and saving happen on the device; sensor readings are never uploaded.</td></tr><tr><td>Third-party services</td><td>No third-party SDK and no analytics.</td></tr><tr><td>Your rights and deletion</td><td>&quot;More → Start over&quot; clears the save; uninstalling the app deletes all local data as well.</td></tr></tbody>
       </table>
-      <p style="font-size:13px">完整的隐私条款见 <a href="/privacy/sunpick/" style="color:#DCE2EA;border-bottom:1px solid rgba(255,255,255,.24)">拾光隐私政策</a>。</p>
+      <p class="note">The full terms live in the SunPick privacy policy. <a class="inline-link" href="/privacy/sunpick/">→</a></p>
     </div>
     <aside>
       <div class="principle" style="padding:22px 20px">
-        <h3 style="font-size:15px">仓库</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">源码在组织仓库里维护，站内不提供安装包下载。</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/MusicBall" target="_blank" rel="noopener">查看 MusicBall ↗</a>
+        <h3 style="font-size:15px">Repository</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">Source is kept in the organisation&#x27;s repositories. This site hosts no installers.</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="https://github.com/harmonyos-works/MusicBall" target="_blank" rel="noopener">Open MusicBall ↗</a>
       </div>
       <div class="principle" style="padding:22px 20px;margin-top:14px">
-        <h3 style="font-size:15px">同站其他作品</h3>
-        <p style="margin:6px 0 0;font-size:13.5px">轻眠 · 拾光花房</p>
-        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">回到全部作品</a>
+        <h3 style="font-size:15px">Elsewhere in the collection</h3>
+        <p style="margin:6px 0 0;font-size:13.5px">LightSleep · Sunlight</p>
+        <a class="btn" style="margin-top:14px;width:100%;justify-content:center" href="/apps/">Back to all works</a>
       </div>
     </aside>
   </div>
@@ -113,8 +116,8 @@
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="next-prev">
-      <a href="/apps/lightsleep/"><small>上一款</small><b>← 轻眠</b></a>
-      <a href="/apps/sunlight/" style="text-align:right"><small>下一款</small><b>拾光花房 →</b></a>
+      <a href="/apps/lightsleep/"><small>Previous</small><b>← LightSleep</b></a>
+      <a href="/apps/sunlight/" style="text-align:right"><small>Next</small><b>Sunlight →</b></a>
     </div>
   </div>
 </section>
@@ -131,26 +134,26 @@
   <defs><linearGradient id="brandGrad" x1="2" y1="2" x2="30" y2="30">
     <stop stop-color="#4A85FF"/><stop offset="1" stop-color="#2A5FD8"/>
   </linearGradient></defs>
-</svg><b>harmonyos-works</b><span>鸿蒙工坊</span></a>
-        <p style="max-width:26em;font-size:13.5px">鸿蒙原生应用合集：记账、助眠、光照养成、手绘日记、主题、图像编辑与节奏小游戏。全部离线优先，数据留在本机。</p>
+</svg><b>harmonyos-works</b><span>native HarmonyOS apps</span></a>
+        <p style="max-width:26em;font-size:13.5px">A collection of native HarmonyOS apps: bookkeeping, sleep, light-grown plants, a drawn diary, a theme, an image editor and a rhythm game. Offline first, with the data left on your own device.</p>
       </div>
-      <div><h4>作品</h4><a href="/apps/bearledger/">小熊记账</a><a href="/apps/lightsleep/">轻眠</a><a href="/apps/sunpick/">拾光</a><a href="/apps/sunlight/">拾光花房</a><a href="/apps/gardennotes/">花园日记</a><a href="/apps/themepack/">铜艺工坊</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">音乐弹力球</a></div>
-      <div><h4>站点</h4>
-        <a href="/apps/">全部作品</a>
-        <a href="/about/">关于本站</a>
-        <a href="/privacy/">隐私与数据</a>
+      <div><h4>Works</h4><a href="/apps/bearledger/">BearLedger</a><a href="/apps/lightsleep/">LightSleep</a><a href="/apps/sunpick/">SunPick</a><a href="/apps/sunlight/">Sunlight</a><a href="/apps/gardennotes/">Garden Notes</a><a href="/apps/themepack/">ThemePack</a><a href="/apps/pixeharmony/">PixeHarmony</a><a href="/apps/musicball/">Music Ball</a></div>
+      <div><h4>Site</h4>
+        <a href="/apps/">All works</a>
+        <a href="/about/">About this site</a>
+        <a href="/privacy/">Privacy and data</a>
       </div>
-      <div><h4>仓库</h4>
+      <div><h4>Repositories</h4>
         <a href="https://github.com/harmonyos-works" target="_blank" rel="noopener">github.com/harmonyos-works ↗</a>
-        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">反馈与问题 ↗</a>
+        <a href="https://github.com/harmonyos-works/issues" target="_blank" rel="noopener">Issues and feedback ↗</a>
       </div>
     </div>
     <div class="footer-note">
-      <span>© 2026–2027 harmonyos-works · 内容核对至 2027-01-01</span>
-      <span>本站为作品展示站点，不托管任何安装包、不提供下载、不收集访客数据 · <a href="/privacy/">隐私说明</a></span>
+      <span>© 2026–2027 harmonyos-works · content checked January 1, 2027</span>
+      <span>A showcase, not a store: no installers hosted, no downloads, no visitor data collected. · <a href="/privacy/">Privacy note</a></span>
     </div>
   </div>
 </footer>
-<script src="../../assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>
