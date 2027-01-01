@@ -672,3 +672,19 @@ p { margin: 0 0 14px; color: var(--dim); }
 .hero-art .t1 { left: -4px; top: 430px; }
 .hero-art .t2 { right: 4px; top: 12px; }
 .hero-art { height: 500px; }
+
+@media (max-width: 900px) {
+  .phone {
+    width: 100%;
+    aspect-ratio: 4 / 3.4;
+    border-radius: 20px;
+    padding: 0;
+    background: none;
+    box-shadow: 0 30px 60px -34px rgba(0, 0, 0, .95);
+  }
+  .phone-in { border-radius: 20px; border-color: rgba(255, 255, 255, .12); }
+  .phone .mock { border-radius: 20px; padding: 16px 15px 18px; font-size: 11px; }
+  .phone .mock-num { font-size: 26px; }
+}
+.showcase { background: #0A0D12; }
+.showcase-wide { background: #0A0D12; }
