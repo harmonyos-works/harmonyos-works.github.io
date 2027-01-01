@@ -702,3 +702,5 @@ p { margin: 0 0 14px; color: var(--dim); }
     z-index: 50;
   }
 }
+
+.brand span { margin-left: 6px; }
