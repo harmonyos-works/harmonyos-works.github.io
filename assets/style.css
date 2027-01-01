@@ -688,3 +688,8 @@ p { margin: 0 0 14px; color: var(--dim); }
 }
 .showcase { background: #0A0D12; }
 .showcase-wide { background: #0A0D12; }
+
+@media (max-width: 620px) {
+  .hero-grid h1 { font-size: 24px; letter-spacing: -0.01em; max-width: none; }
+  .detail-title h1 { font-size: 30px; }
+}
